@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/nachekketh/contracts -I /home/user/g18/nachekketh/rtl -s tb_board_top -o /home/user/g18/nachekketh/build/tb_board_top/tb_board_top.vvp /home/user/g18/nachekketh/rtl/uart_tx.v /home/user/g18/nachekketh/rtl/uart_rx.v /home/user/g18/nachekketh/rtl/uart_fifo.v /home/user/g18/nachekketh/rtl/uart_periph.v /home/user/g18/nachekketh/rtl/board/reset_sync.v /home/user/g18/nachekketh/rtl/board/nexys_a7_top.v /home/user/g18/nachekketh/sim/models/MMCME2_BASE.v /home/user/g18/nachekketh/sim/models/BUFG.v /home/user/g18/nachekketh/sim/models/g18_soc_model.v /home/user/g18/nachekketh/sim/tb_board_top.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/nachekketh/build/tb_board_top/tb_board_top.vvp
+COVER board clock_period_ps=40000 heartbeat_toggles=2352 echoed_bytes=65 reset_button_presses=2
+PASS tb_board_top: 25 MHz clock, reset release after lock, LEDs and 115200-baud echo correct
+/home/user/g18/nachekketh/sim/tb_board_top.v:176: $finish called at 6023232227 (1ps)
+[exit code 0]
+

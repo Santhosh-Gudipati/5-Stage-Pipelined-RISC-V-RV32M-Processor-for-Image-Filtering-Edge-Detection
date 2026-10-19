@@ -1,0 +1,4 @@
+$ /usr/bin/python3 scripts/check_pins.py
+PASS check_pins: 20 pins and IO standards match Digilent's master XDC
+[exit code 0]
+
