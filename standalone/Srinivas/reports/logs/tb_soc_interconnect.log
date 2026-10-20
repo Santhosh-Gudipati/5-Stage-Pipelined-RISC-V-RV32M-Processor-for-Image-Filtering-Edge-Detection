@@ -1,0 +1,10 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/srinivas/contracts -I /home/user/g18/srinivas/rtl -s tb_soc_interconnect -o /home/user/g18/srinivas/build/tb_soc_interconnect/tb_soc_interconnect.vvp /home/user/g18/srinivas/rtl/soc_interconnect.v /home/user/g18/srinivas/sim/models/slave_model.v /home/user/g18/srinivas/sim/tb_soc_interconnect.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/srinivas/build/tb_soc_interconnect/tb_soc_interconnect.vvp
+COVER interconnect transactions=4055 error_responses=1868 wait_cycles=978
+COVER per_region dmem=398 img_in=445 img_hw=391 img_sw=439 accel=382 uart=411 counter=346 scratch=405 imem=429 unmapped=409
+PASS tb_soc_interconnect: 4055 transactions decoded, routed and answered exactly once
+/home/user/g18/srinivas/sim/tb_soc_interconnect.v:279: $finish called at 363600000 (1ps)
+[exit code 0]
+
