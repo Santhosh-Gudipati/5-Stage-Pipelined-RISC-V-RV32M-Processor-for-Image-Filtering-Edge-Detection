@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/gowtham/contracts -I /home/user/g18/gowtham/rtl -s tb_neighbor_addr -o /home/user/g18/gowtham/build/tb_neighbor_addr/tb_neighbor_addr.vvp /home/user/g18/gowtham/rtl/neighbor_addr.v /home/user/g18/gowtham/sim/tb_neighbor_addr.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/gowtham/build/tb_neighbor_addr/tb_neighbor_addr.vvp
+COVER neighbor cases=36864 border_pixels=252 interior_pixels=3844
+PASS tb_neighbor_addr: all 36864 pixel/tap addresses and border flags correct
+/home/user/g18/gowtham/sim/tb_neighbor_addr.v:69: $finish called at 36864000 (1ps)
+[exit code 0]
+

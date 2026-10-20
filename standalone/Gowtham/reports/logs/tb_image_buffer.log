@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/gowtham/contracts -I /home/user/g18/gowtham/rtl -s tb_image_buffer -o /home/user/g18/gowtham/build/tb_image_buffer/tb_image_buffer.vvp /home/user/g18/gowtham/rtl/image_buffer.v /home/user/g18/gowtham/sim/tb_image_buffer.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/gowtham/build/tb_image_buffer/tb_image_buffer.vvp
+COVER image_buffer cpu_reads=3562 pixel_reads=2513 byte_enable_patterns=16 lock_cycles=20
+PASS tb_image_buffer: contents, byte lanes, latency, random traffic and lock correct
+/home/user/g18/gowtham/sim/tb_image_buffer.v:217: $finish called at 327400000 (1ps)
+[exit code 0]
+

@@ -1,0 +1,5 @@
+$ /usr/bin/python3 scripts/check_vectors.py
+Generated vectors: 36864 neighbour cases, 4 images, 46632 busy cycles per frame
+PASS check_vectors: 10 vector files reproduce exactly from the reference
+[exit code 0]
+
