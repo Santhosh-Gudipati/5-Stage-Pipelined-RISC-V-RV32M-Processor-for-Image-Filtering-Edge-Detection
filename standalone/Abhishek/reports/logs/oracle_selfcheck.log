@@ -1,0 +1,4 @@
+$ /usr/bin/python3 reference/filter_oracle.py
+PASS oracle_selfcheck: hand-calculated windows agree
+[exit code 0]
+
