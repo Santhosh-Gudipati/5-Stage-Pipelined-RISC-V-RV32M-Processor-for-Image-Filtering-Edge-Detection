@@ -1,0 +1,35 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/santhosh/contracts -I /home/user/g18/santhosh/rtl -s tb_core_programs -o /home/user/g18/santhosh/build/tb_core_resets/tb_core_resets.vvp /home/user/g18/santhosh/rtl/cpu_decoder.v /home/user/g18/santhosh/rtl/cpu_regfile.v /home/user/g18/santhosh/rtl/cpu_alu.v /home/user/g18/santhosh/rtl/cpu_branch_unit.v /home/user/g18/santhosh/rtl/cpu_load_store.v /home/user/g18/santhosh/rtl/cpu_muldiv.v /home/user/g18/santhosh/rtl/cpu_hazard_unit.v /home/user/g18/santhosh/rtl/rv32im_core.v /home/user/g18/santhosh/sim/models/imem_model.v /home/user/g18/santhosh/sim/models/dbus_mem_model.v /home/user/g18/santhosh/sim/tb_core_programs.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/santhosh/build/tb_core_resets/tb_core_resets.vvp +PROG=random +WAIT=1 +RESETS=1
+WARNING: /home/user/g18/santhosh/sim/tb_core_programs.v:201: $readmemh(random.hex): Not enough words in the file for the requested range [0:8191].
+COVER random wait=1 retired=4120 cycles=10974 fwd_mem=427 fwd_wb=415 load_use=349 md_wait=5657 mem_wait=407 redirects=169 id_hold=814 bus_errors=0 resets=3
+COVER random md_starts mul=57 mulh=50 mulhsu=60 mulhu=51 div=51 divu=50 rem=55 remu=59
+PASS tb_core_programs: random wait=1: 4120 retirements, stop fault 6 and memory match the reference
+/home/user/g18/santhosh/sim/tb_core_programs.v:271: $finish called at 439280000 (1ps)
+[exit code 0]
+
+$ vvp -n /home/user/g18/santhosh/build/tb_core_resets/tb_core_resets.vvp +PROG=muldiv +WAIT=1 +RESETS=1
+WARNING: /home/user/g18/santhosh/sim/tb_core_programs.v:201: $readmemh(muldiv.hex): Not enough words in the file for the requested range [0:8191].
+COVER muldiv wait=1 retired=685 cycles=2992 fwd_mem=413 fwd_wb=271 load_use=0 md_wait=2177 mem_wait=54 redirects=1 id_hold=203 bus_errors=0 resets=3
+COVER muldiv md_starts mul=29 mulh=18 mulhsu=18 mulhu=19 div=20 divu=19 rem=20 remu=18
+PASS tb_core_programs: muldiv wait=1: 685 retirements, stop fault 6 and memory match the reference
+/home/user/g18/santhosh/sim/tb_core_programs.v:271: $finish called at 120000000 (1ps)
+[exit code 0]
+
+$ vvp -n /home/user/g18/santhosh/build/tb_core_resets/tb_core_resets.vvp +PROG=hazards +WAIT=1 +RESETS=1
+WARNING: /home/user/g18/santhosh/sim/tb_core_programs.v:201: $readmemh(hazards.hex): Not enough words in the file for the requested range [0:8191].
+COVER hazards wait=1 retired=60 cycles=255 fwd_mem=40 fwd_wb=43 load_use=28 md_wait=12 mem_wait=23 redirects=7 id_hold=32 bus_errors=0 resets=3
+COVER hazards md_starts mul=4 mulh=0 mulhsu=0 mulhu=0 div=0 divu=0 rem=0 remu=0
+PASS tb_core_programs: hazards wait=1: 60 retirements, stop fault 6 and memory match the reference
+/home/user/g18/santhosh/sim/tb_core_programs.v:271: $finish called at 10520000 (1ps)
+[exit code 0]
+
+$ vvp -n /home/user/g18/santhosh/build/tb_core_resets/tb_core_resets.vvp +PROG=memory +WAIT=1 +RESETS=1
+WARNING: /home/user/g18/santhosh/sim/tb_core_programs.v:201: $readmemh(memory.hex): Not enough words in the file for the requested range [0:8191].
+COVER memory wait=1 retired=40 cycles=198 fwd_mem=30 fwd_wb=18 load_use=0 md_wait=0 mem_wait=38 redirects=0 id_hold=28 bus_errors=0 resets=3
+COVER memory md_starts mul=0 mulh=0 mulhsu=0 mulhu=0 div=0 divu=0 rem=0 remu=0
+PASS tb_core_programs: memory wait=1: 40 retirements, stop fault 6 and memory match the reference
+/home/user/g18/santhosh/sim/tb_core_programs.v:271: $finish called at 8240000 (1ps)
+[exit code 0]
+
