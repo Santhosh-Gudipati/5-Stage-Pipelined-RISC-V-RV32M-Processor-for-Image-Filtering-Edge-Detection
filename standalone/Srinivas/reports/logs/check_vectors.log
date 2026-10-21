@@ -1,0 +1,5 @@
+$ /usr/bin/python3 scripts/check_vectors.py
+Generated firmware test data: 15 filter cases, dot=-132
+PASS check_vectors: 20 data files reproduce exactly from the reference
+[exit code 0]
+

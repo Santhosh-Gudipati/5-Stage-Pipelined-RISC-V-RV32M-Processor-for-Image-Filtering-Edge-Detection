@@ -1,0 +1,7 @@
+$ /usr/bin/python3 scripts/build_firmware.py
+   text	   data	    bss	    dec	    hex	filename
+   3788	      0	     40	   3828	    ef4	/home/user/g18/srinivas/build/firmware/firmware.elf
+COVER firmware code_bytes=3388 rodata_bytes=400 instructions=847 m_instructions_present=8/8
+PASS build_firmware: RV32IM ELF built, no compressed instructions, all 8 RV32M instructions present, imem/dmem hex written
+[exit code 0]
+
