@@ -1,0 +1,12 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/abhishek/contracts -I /home/user/g18/abhishek/rtl -s tb_filter_datapath -o /home/user/g18/abhishek/build/tb_filter_datapath/tb_filter_datapath.vvp /home/user/g18/abhishek/rtl/filter_kernel_rom.v /home/user/g18/abhishek/rtl/filter_mac.v /home/user/g18/abhishek/rtl/filter_postproc.v /home/user/g18/abhishek/rtl/filter_datapath.v /home/user/g18/abhishek/sim/tb_filter_datapath.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/abhishek/build/tb_filter_datapath/tb_filter_datapath.vvp
+COVER windows=4623 gaussian=931 sharpen=941 sobel=1642 custom=1109
+COVER clamp_low=879 clamp_high=499 accumulation_limit=5 gaussian_shift_ignored=684
+COVER sobel_threshold_equal=152 sobel_threshold_minus_1=151
+COVER tap_gaps=4692 back_to_back_windows=722 reset_mid_window=1
+PASS tb_filter_datapath: 4623 windows match the oracle with exact 2-cycle latency
+/home/user/g18/abhishek/sim/tb_filter_datapath.v:343: $finish called at 2444280000 (1ps)
+[exit code 0]
+
