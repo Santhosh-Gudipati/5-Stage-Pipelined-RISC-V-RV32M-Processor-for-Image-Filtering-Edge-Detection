@@ -1,0 +1,11 @@
+$ /usr/bin/python3 scripts/mutation_check.py
+  mutant 1: neighbour column offsets swapped                   -> detected
+  mutant 2: border misses last column                          -> detected
+  mutant 3: CPU port ignores the lock                          -> detected
+  mutant 4: pixel write goes to wrong lane                     -> detected
+  mutant 5: done raised one pixel early                        -> detected
+  mutant 6: border copies the wrong value                      -> detected
+  mutant 7: byte enable ignored on CPU writes                  -> detected
+PASS mutation_check: all 7 injected bugs were detected
+[exit code 0]
+
