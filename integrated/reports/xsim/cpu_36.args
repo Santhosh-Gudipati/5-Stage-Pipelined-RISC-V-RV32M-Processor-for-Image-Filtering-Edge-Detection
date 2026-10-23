@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_36_simulator.log
+-testplusarg
+PROG=fault_misaligned_jalr
+-testplusarg
+WAIT=0

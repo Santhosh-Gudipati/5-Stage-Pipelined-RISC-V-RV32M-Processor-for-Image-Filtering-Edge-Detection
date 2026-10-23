@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_31_simulator.log
+-testplusarg
+PROG=fault_load_then_illegal_use
+-testplusarg
+WAIT=3

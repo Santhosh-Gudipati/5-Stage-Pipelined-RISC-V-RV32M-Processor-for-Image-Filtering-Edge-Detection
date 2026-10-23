@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_39_simulator.log
+-testplusarg
+PROG=fault_misaligned_lh
+-testplusarg
+WAIT=3

@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_49_simulator.log
+-testplusarg
+PROG=memory
+-testplusarg
+WAIT=3

@@ -1,0 +1,39 @@
+{
+  "unchanged_owned_rtl": [
+    "rtl/Santhosh/cpu_muldiv.v",
+    "rtl/Santhosh/cpu_hazard_unit.v",
+    "rtl/Santhosh/cpu_load_store.v",
+    "rtl/Santhosh/cpu_branch_unit.v",
+    "rtl/Santhosh/cpu_regfile.v",
+    "rtl/Santhosh/cpu_alu.v",
+    "rtl/Santhosh/cpu_decoder.v",
+    "rtl/Santhosh/cpu_defs.vh",
+    "rtl/Santhosh/rv32im_core.v",
+    "rtl/Abhishek/filter_postproc.v",
+    "rtl/Abhishek/filter_kernel_rom.v",
+    "rtl/Abhishek/filter_datapath.v",
+    "rtl/Abhishek/filter_mac.v",
+    "rtl/Gowtham/word_ram.v",
+    "rtl/Gowtham/image_buffer.v",
+    "rtl/Gowtham/neighbor_addr.v",
+    "rtl/Gowtham/frame_controller.v",
+    "rtl/Srinivas/accel_regs.v",
+    "rtl/Srinivas/scratch_regs.v",
+    "rtl/Srinivas/perf_counters.v",
+    "rtl/Srinivas/soc_interconnect.v",
+    "rtl/Nachekketh/uart_tx.v",
+    "rtl/Nachekketh/uart_periph.v",
+    "rtl/Nachekketh/uart_fifo.v",
+    "rtl/Nachekketh/uart_rx.v",
+    "rtl/Nachekketh/board/reset_sync.v"
+  ],
+  "changed_owned_rtl": [
+    "rtl/Nachekketh/board/nexys_a7_top.v"
+  ],
+  "oscillator_hz": 100000000,
+  "system_clock_hz": 25000000,
+  "uart_divider": 217,
+  "actual_baud": 115207.3732718894,
+  "baud_error_percent": 0.006400409626228232,
+  "STA_status": "NOT RUN: Vivado is unavailable. Static consistency only."
+}

@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_32_simulator.log
+-testplusarg
+PROG=fault_misaligned_branch
+-testplusarg
+WAIT=0

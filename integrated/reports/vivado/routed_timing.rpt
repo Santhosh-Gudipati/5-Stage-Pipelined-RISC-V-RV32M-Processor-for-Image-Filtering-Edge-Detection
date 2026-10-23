@@ -1,0 +1,806 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Oct 25 16:34:14 2026
+| Host         : DESKTOP-ANE7SAU running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -report_unconstrained -file C:/Users/SAI/Downloads/RV32IM_Image_System_Integrated/RV32IM_Image_System/reports/vivado/routed_timing.rpt
+| Design       : top
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule      Severity  Description                                 Violations  
+--------  --------  ------------------------------------------  ----------  
+DPIR-1    Warning   Asynchronous driver check                   135         
+LUTAR-1   Warning   LUT drives async reset alert                1           
+SYNTH-6   Warning   Timing of a RAM block might be sub-optimal  19          
+SYNTH-10  Warning   Wide multiplier                             4           
+SYNTH-15  Warning   Byte wide write enable not inferred         16          
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (2)
+6. checking no_output_delay (11)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (2)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 2 input ports with no input delay but user has a false path constraint. (MEDIUM)
+
+
+6. checking no_output_delay (11)
+--------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 11 ports with no output delay but user has a false path constraint (MEDIUM)
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+     18.261        0.000                      0                 6753        0.048        0.000                      0                 6753        3.000        0.000                       0                  2062  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock                Waveform(ns)       Period(ns)      Frequency(MHz)
+-----                ------------       ----------      --------------
+sys_clk_pin          {0.000 5.000}      10.000          100.000         
+  clk_25_unbuffered  {0.000 20.000}     40.000          25.000          
+  clk_feedback       {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock                    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----                    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+sys_clk_pin                                                                                                                                                            3.000        0.000                       0                     1  
+  clk_25_unbuffered       18.261        0.000                      0                 5006        0.048        0.000                      0                 5006       18.750        0.000                       0                  2059  
+  clk_feedback                                                                                                                                                         8.751        0.000                       0                     2  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group         From Clock         To Clock               WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------         ----------         --------               -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+**async_default**  clk_25_unbuffered  clk_25_unbuffered       27.223        0.000                      0                 1747        1.857        0.000                      0                 1747  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group         From Clock         To Clock         
+----------         ----------         --------         
+(none)             clk_25_unbuffered                     
+(none)                                clk_25_unbuffered  
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  sys_clk_pin
+  To Clock:  sys_clk_pin
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        3.000ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         sys_clk_pin
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { CLK100MHZ }
+
+Check Type        Corner  Lib Pin            Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     MMCME2_ADV/CLKIN1  n/a            1.249         10.000      8.751      MMCME2_ADV_X1Y2  board/clock_generator/CLKIN1
+Max Period        n/a     MMCME2_ADV/CLKIN1  n/a            100.000       10.000      90.000     MMCME2_ADV_X1Y2  board/clock_generator/CLKIN1
+Low Pulse Width   Slow    MMCME2_ADV/CLKIN1  n/a            2.000         5.000       3.000      MMCME2_ADV_X1Y2  board/clock_generator/CLKIN1
+High Pulse Width  Slow    MMCME2_ADV/CLKIN1  n/a            2.000         5.000       3.000      MMCME2_ADV_X1Y2  board/clock_generator/CLKIN1
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_25_unbuffered
+  To Clock:  clk_25_unbuffered
+
+Setup :            0  Failing Endpoints,  Worst Slack       18.261ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.048ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack       18.750ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             18.261ns  (required time - arrival time)
+  Source:                 board/soc/fabric/output_image/memory_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            board/soc/instruction_memory/memory_reg_1_1/ENARDEN
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             clk_25_unbuffered
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            40.000ns  (clk_25_unbuffered rise@40.000ns - clk_25_unbuffered rise@0.000ns)
+  Data Path Delay:        21.165ns  (logic 5.699ns (26.926%)  route 15.466ns (73.074%))
+  Logic Levels:           17  (CARRY4=2 LUT3=3 LUT5=3 LUT6=8 MUXF7=1)
+  Clock Path Skew:        -0.040ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.925ns = ( 45.925 - 40.000 ) 
+    Source Clock Delay      (SCD):    6.293ns
+    Clock Pessimism Removal (CPR):    0.328ns
+  Clock Uncertainty:      0.091ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.168ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.088     2.803 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.719     4.522    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     4.618 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.675     6.293    board/soc/fabric/output_image/CLK
+    RAMB36_X1Y11         RAMB36E1                                     r  board/soc/fabric/output_image/memory_reg/CLKBWRCLK
+  -------------------------------------------------------------------    -------------------
+    RAMB36_X1Y11         RAMB36E1 (Prop_ramb36e1_CLKBWRCLK_DOBDO[31])
+                                                      2.454     8.747 f  board/soc/fabric/output_image/memory_reg/DOBDO[31]
+                         net (fo=2, routed)           1.664    10.412    board/soc/fabric/output_image/memory_reg_0[31]
+    SLICE_X56Y62         LUT3 (Prop_lut3_I0_O)        0.150    10.562 f  board/soc/fabric/output_image/registers_reg_r1_0_31_30_31_i_5__0/O
+                         net (fo=1, routed)           0.924    11.486    board/soc/fabric/interconnect/img_hw_rdata[30]
+    SLICE_X50Y64         LUT5 (Prop_lut5_I0_O)        0.328    11.814 f  board/soc/fabric/interconnect/registers_reg_r1_0_31_30_31_i_4/O
+                         net (fo=2, routed)           0.000    11.814    board/soc/fabric/interconnect/registers_reg_r1_0_31_30_31_i_4_n_0
+    SLICE_X50Y64         MUXF7 (Prop_muxf7_I0_O)      0.209    12.023 f  board/soc/fabric/interconnect/registers_reg_r1_0_31_12_17_i_46/O
+                         net (fo=1, routed)           0.585    12.608    board/soc/fabric/interconnect/registers_reg_r1_0_31_12_17_i_46_n_0
+    SLICE_X49Y64         LUT6 (Prop_lut6_I1_O)        0.297    12.905 f  board/soc/fabric/interconnect/registers_reg_r1_0_31_12_17_i_27/O
+                         net (fo=3, routed)           0.626    13.531    board/soc/fabric/interconnect/registers_reg_r1_0_31_12_17_i_27_n_0
+    SLICE_X47Y71         LUT6 (Prop_lut6_I4_O)        0.124    13.655 f  board/soc/fabric/interconnect/registers_reg_r1_0_31_12_17_i_16/O
+                         net (fo=16, routed)          0.582    14.237    board/soc/cpu/muldiv/e_b_reg[17]
+    SLICE_X50Y77         LUT5 (Prop_lut5_I2_O)        0.124    14.361 f  board/soc/cpu/muldiv/registers_reg_r1_0_31_12_17_i_6/O
+                         net (fo=6, routed)           0.355    14.716    board/soc/cpu/muldiv/w_mem_size_reg[1]_3
+    SLICE_X49Y77         LUT5 (Prop_lut5_I2_O)        0.124    14.840 f  board/soc/cpu/muldiv/mul_a[16]_i_1/O
+                         net (fo=18, routed)          1.829    16.669    board/soc/cpu/ex_a[16]
+    SLICE_X52Y88         LUT3 (Prop_lut3_I2_O)        0.152    16.821 f  board/soc/cpu/m_addr[16]_i_11/O
+                         net (fo=12, routed)          1.273    18.094    board/soc/cpu/m_addr[16]_i_11_n_0
+    SLICE_X50Y91         LUT6 (Prop_lut6_I3_O)        0.326    18.420 r  board/soc/cpu/m_addr[0]_i_42/O
+                         net (fo=2, routed)           0.500    18.920    board/soc/cpu/m_addr[0]_i_42_n_0
+    SLICE_X46Y90         CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.550    19.470 r  board/soc/cpu/m_addr_reg[0]_i_32/CO[3]
+                         net (fo=1, routed)           0.000    19.470    board/soc/cpu/m_addr_reg[0]_i_32_n_0
+    SLICE_X46Y91         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.587 f  board/soc/cpu/m_addr_reg[0]_i_22/CO[3]
+                         net (fo=1, routed)           0.879    20.466    board/soc/cpu/alu/data4
+    SLICE_X47Y96         LUT3 (Prop_lut3_I1_O)        0.124    20.590 f  board/soc/cpu/m_addr[0]_i_10/O
+                         net (fo=1, routed)           0.412    21.002    board/soc/cpu/m_addr[0]_i_10_n_0
+    SLICE_X48Y96         LUT6 (Prop_lut6_I0_O)        0.124    21.126 f  board/soc/cpu/m_addr[0]_i_3/O
+                         net (fo=1, routed)           0.726    21.852    board/soc/cpu/m_addr[0]_i_3_n_0
+    SLICE_X46Y95         LUT6 (Prop_lut6_I2_O)        0.124    21.976 f  board/soc/cpu/m_addr[0]_i_1/O
+                         net (fo=40, routed)          1.379    23.355    board/soc/cpu/alu_result[0]
+    SLICE_X32Y79         LUT6 (Prop_lut6_I1_O)        0.124    23.479 r  board/soc/cpu/d_pc[31]_i_2/O
+                         net (fo=1, routed)           0.432    23.911    board/soc/cpu/muldiv/d_pc_reg[31]
+    SLICE_X34Y79         LUT6 (Prop_lut6_I1_O)        0.124    24.035 r  board/soc/cpu/muldiv/d_pc[31]_i_1/O
+                         net (fo=35, routed)          0.921    24.956    board/soc/cpu/muldiv/cpu_halted_reg[0]
+    SLICE_X35Y89         LUT6 (Prop_lut6_I5_O)        0.124    25.080 r  board/soc/cpu/muldiv/memory_reg_0_0_i_1__0/O
+                         net (fo=8, routed)           2.379    27.458    board/soc/instruction_memory/memory_reg_3_1_0
+    RAMB36_X1Y14         RAMB36E1                                     r  board/soc/instruction_memory/memory_reg_1_1/ENARDEN
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                     40.000    40.000 r  
+    E3                                                0.000    40.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000    40.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    41.411 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.162    42.573    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.083    42.656 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.639    44.295    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    44.386 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.539    45.925    board/soc/instruction_memory/CLK
+    RAMB36_X1Y14         RAMB36E1                                     r  board/soc/instruction_memory/memory_reg_1_1/CLKARDCLK
+                         clock pessimism              0.328    46.253    
+                         clock uncertainty           -0.091    46.162    
+    RAMB36_X1Y14         RAMB36E1 (Setup_ramb36e1_CLKARDCLK_ENARDEN)
+                                                     -0.443    45.719    board/soc/instruction_memory/memory_reg_1_1
+  -------------------------------------------------------------------
+                         required time                         45.719    
+                         arrival time                         -27.458    
+  -------------------------------------------------------------------
+                         slack                                 18.261    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.048ns  (arrival time - required time)
+  Source:                 board/soc/fabric/scratch/words_reg[10][26]/C
+                            (rising edge-triggered cell FDCE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            board/soc/fabric/scratch/s_rdata_reg[26]/D
+                            (rising edge-triggered cell FDCE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             clk_25_unbuffered
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_25_unbuffered rise@0.000ns - clk_25_unbuffered rise@0.000ns)
+  Data Path Delay:        0.418ns  (logic 0.267ns (63.922%)  route 0.151ns (36.078%))
+  Logic Levels:           3  (LUT6=1 MUXF7=1 MUXF8=1)
+  Clock Path Skew:        0.265ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.369ns
+    Source Clock Delay      (SCD):    1.820ns
+    Clock Pessimism Removal (CPR):    0.283ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.440     0.690    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.050     0.740 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.499     1.239    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.265 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.556     1.820    board/soc/fabric/scratch/CLK
+    SLICE_X52Y69         FDCE                                         r  board/soc/fabric/scratch/words_reg[10][26]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y69         FDCE (Prop_fdce_C_Q)         0.141     1.961 r  board/soc/fabric/scratch/words_reg[10][26]/Q
+                         net (fo=1, routed)           0.151     2.112    board/soc/fabric/scratch/words_reg[10]_10[26]
+    SLICE_X51Y68         LUT6 (Prop_lut6_I1_O)        0.045     2.157 r  board/soc/fabric/scratch/s_rdata[26]_i_6/O
+                         net (fo=1, routed)           0.000     2.157    board/soc/fabric/scratch/s_rdata[26]_i_6_n_0
+    SLICE_X51Y68         MUXF7 (Prop_muxf7_I0_O)      0.062     2.219 r  board/soc/fabric/scratch/s_rdata_reg[26]_i_3/O
+                         net (fo=1, routed)           0.000     2.219    board/soc/fabric/scratch/s_rdata_reg[26]_i_3_n_0
+    SLICE_X51Y68         MUXF8 (Prop_muxf8_I1_O)      0.019     2.238 r  board/soc/fabric/scratch/s_rdata_reg[26]_i_1/O
+                         net (fo=1, routed)           0.000     2.238    board/soc/fabric/scratch/words[26]
+    SLICE_X51Y68         FDCE                                         r  board/soc/fabric/scratch/s_rdata_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.480     0.918    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.053     0.971 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.544     1.514    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.543 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.826     2.369    board/soc/fabric/scratch/CLK
+    SLICE_X51Y68         FDCE                                         r  board/soc/fabric/scratch/s_rdata_reg[26]/C
+                         clock pessimism             -0.283     2.085    
+    SLICE_X51Y68         FDCE (Hold_fdce_C_D)         0.105     2.190    board/soc/fabric/scratch/s_rdata_reg[26]
+  -------------------------------------------------------------------
+                         required time                         -2.190    
+                         arrival time                           2.238    
+  -------------------------------------------------------------------
+                         slack                                  0.048    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_25_unbuffered
+Waveform(ns):       { 0.000 20.000 }
+Period(ns):         40.000
+Sources:            { board/clock_generator/CLKOUT0 }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         40.000      37.056     RAMB36_X1Y10     board/soc/fabric/input_image/memory_reg/CLKARDCLK
+Max Period        n/a     MMCME2_ADV/CLKOUT0  n/a            213.360       40.000      173.360    MMCME2_ADV_X1Y2  board/clock_generator/CLKOUT0
+Low Pulse Width   Slow    RAMD32/CLK          n/a            1.250         20.000      18.750     SLICE_X46Y80     board/soc/cpu/regfile/registers_reg_r1_0_31_0_5/RAMA/CLK
+High Pulse Width  Slow    RAMD32/CLK          n/a            1.250         20.000      18.750     SLICE_X46Y80     board/soc/cpu/regfile/registers_reg_r1_0_31_0_5/RAMA/CLK
+
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_feedback
+  To Clock:  clk_feedback
+
+Setup :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+Hold  :           NA  Failing Endpoints,  Worst Slack           NA  ,  Total Violation           NA
+PW    :            0  Failing Endpoints,  Worst Slack        8.751ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_feedback
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { board/clock_generator/CLKFBOUT }
+
+Check Type  Corner  Lib Pin              Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location         Pin
+Min Period  n/a     MMCME2_ADV/CLKFBOUT  n/a            1.249         10.000      8.751      MMCME2_ADV_X1Y2  board/clock_generator/CLKFBOUT
+Max Period  n/a     MMCME2_ADV/CLKFBIN   n/a            100.000       10.000      90.000     MMCME2_ADV_X1Y2  board/clock_generator/CLKFBIN
+
+
+
+---------------------------------------------------------------------------------------------------
+Path Group:  **async_default**
+From Clock:  clk_25_unbuffered
+  To Clock:  clk_25_unbuffered
+
+Setup :            0  Failing Endpoints,  Worst Slack       27.223ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        1.857ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             27.223ns  (required time - arrival time)
+  Source:                 board/reset_generator/chain_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            board/soc/cpu/e_pc_reg[11]/CLR
+                            (recovery check against rising-edge clock clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            40.000ns  (clk_25_unbuffered rise@40.000ns - clk_25_unbuffered rise@0.000ns)
+  Data Path Delay:        12.140ns  (logic 0.715ns (5.890%)  route 11.425ns (94.110%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.141ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.892ns = ( 45.892 - 40.000 ) 
+    Source Clock Delay      (SCD):    6.344ns
+    Clock Pessimism Removal (CPR):    0.311ns
+  Clock Uncertainty:      0.091ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Discrete Jitter          (DJ):    0.168ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.088     2.803 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.719     4.522    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     4.618 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.725     6.344    board/reset_generator/CLK
+    SLICE_X0Y96          FDCE                                         r  board/reset_generator/chain_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X0Y96          FDCE (Prop_fdce_C_Q)         0.419     6.763 r  board/reset_generator/chain_reg[2]/Q
+                         net (fo=6, routed)           3.096     9.858    board/reset_generator/chain[2]
+    SLICE_X30Y70         LUT1 (Prop_lut1_I0_O)        0.296    10.154 f  board/reset_generator/FSM_sequential_state[2]_i_2/O
+                         net (fo=1747, routed)        8.329    18.484    board/soc/cpu/want_high_reg
+    SLICE_X51Y84         FDCE                                         f  board/soc/cpu/e_pc_reg[11]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                     40.000    40.000 r  
+    E3                                                0.000    40.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000    40.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.411    41.411 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.162    42.573    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.083    42.656 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.639    44.295    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    44.386 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.505    45.892    board/soc/cpu/CLK
+    SLICE_X51Y84         FDCE                                         r  board/soc/cpu/e_pc_reg[11]/C
+                         clock pessimism              0.311    46.203    
+                         clock uncertainty           -0.091    46.112    
+    SLICE_X51Y84         FDCE (Recov_fdce_C_CLR)     -0.405    45.707    board/soc/cpu/e_pc_reg[11]
+  -------------------------------------------------------------------
+                         required time                         45.707    
+                         arrival time                         -18.484    
+  -------------------------------------------------------------------
+                         slack                                 27.223    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.857ns  (arrival time - required time)
+  Source:                 board/reset_generator/chain_reg[2]/C
+                            (rising edge-triggered cell FDCE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            board/soc/fabric/uart/rx_fifo/write_ptr_reg[0]/CLR
+                            (removal check against rising-edge clock clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             **async_default**
+  Path Type:              Removal (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_25_unbuffered rise@0.000ns - clk_25_unbuffered rise@0.000ns)
+  Data Path Delay:        1.783ns  (logic 0.226ns (12.676%)  route 1.557ns (87.324%))
+  Logic Levels:           1  (LUT1=1)
+  Clock Path Skew:        -0.007ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.374ns
+    Source Clock Delay      (SCD):    1.868ns
+    Clock Pessimism Removal (CPR):    0.512ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.440     0.690    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.050     0.740 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.499     1.239    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.265 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.604     1.868    board/reset_generator/CLK
+    SLICE_X0Y96          FDCE                                         r  board/reset_generator/chain_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X0Y96          FDCE (Prop_fdce_C_Q)         0.128     1.996 r  board/reset_generator/chain_reg[2]/Q
+                         net (fo=6, routed)           1.372     3.368    board/reset_generator/chain[2]
+    SLICE_X30Y70         LUT1 (Prop_lut1_I0_O)        0.098     3.466 f  board/reset_generator/FSM_sequential_state[2]_i_2/O
+                         net (fo=1747, routed)        0.185     3.651    board/soc/fabric/uart/rx_fifo/write_ptr_reg[3]_0
+    SLICE_X30Y70         FDCE                                         f  board/soc/fabric/uart/rx_fifo/write_ptr_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.480     0.918    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.053     0.971 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.544     1.514    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.543 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.831     2.374    board/soc/fabric/uart/rx_fifo/CLK
+    SLICE_X30Y70         FDCE                                         r  board/soc/fabric/uart/rx_fifo/write_ptr_reg[0]/C
+                         clock pessimism             -0.512     1.861    
+    SLICE_X30Y70         FDCE (Remov_fdce_C_CLR)     -0.067     1.794    board/soc/fabric/uart/rx_fifo/write_ptr_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.794    
+                         arrival time                           3.651    
+  -------------------------------------------------------------------
+                         slack                                  1.857    
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk_25_unbuffered
+  To Clock:  
+
+Max Delay            11 Endpoints
+Min Delay            11 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 board/soc/fabric/uart/transmitter/tx_reg/C
+                            (rising edge-triggered cell FDPE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            UART_RXD_OUT
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        9.047ns  (logic 4.073ns (45.026%)  route 4.973ns (54.974%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.186ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Discrete Jitter          (DJ):    0.168ns
+    Phase Error              (PE):    0.099ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.482     1.482 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.233     2.715    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.088     2.803 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.719     4.522    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.096     4.618 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.627     6.246    board/soc/fabric/uart/transmitter/CLK
+    SLICE_X38Y69         FDPE                                         r  board/soc/fabric/uart/transmitter/tx_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X38Y69         FDPE (Prop_fdpe_C_Q)         0.518     6.764 r  board/soc/fabric/uart/transmitter/tx_reg/Q
+                         net (fo=1, routed)           4.973    11.737    UART_RXD_OUT_OBUF
+    D4                   OBUF (Prop_obuf_I_O)         3.555    15.292 r  UART_RXD_OUT_OBUF_inst/O
+                         net (fo=0)                   0.000    15.292    UART_RXD_OUT
+    D4                                                                r  UART_RXD_OUT (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 board/heartbeat_reg[23]/C
+                            (rising edge-triggered cell FDCE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Destination:            LED[15]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        2.117ns  (logic 1.433ns (67.709%)  route 0.684ns (32.291%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.186ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Discrete Jitter          (DJ):    0.168ns
+    Phase Error              (PE):    0.099ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.250     0.250 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.440     0.690    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.050     0.740 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.499     1.239    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     1.265 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.574     1.838    board/clk
+    SLICE_X14Y57         FDCE                                         r  board/heartbeat_reg[23]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y57         FDCE (Prop_fdce_C_Q)         0.164     2.002 r  board/heartbeat_reg[23]/Q
+                         net (fo=2, routed)           0.684     2.686    LED_OBUF[15]
+    V11                  OBUF (Prop_obuf_I_O)         1.269     3.955 r  LED_OBUF[15]_inst/O
+                         net (fo=0)                   0.000     3.955    LED[15]
+    V11                                                               r  LED[15] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk_25_unbuffered
+
+Max Delay             4 Endpoints
+Min Delay             4 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 UART_TXD_IN
+                            (input port)
+  Destination:            board/soc/fabric/uart/receiver/rx_meta_reg/D
+                            (rising edge-triggered cell FDPE clocked by clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        6.057ns  (logic 1.490ns (24.596%)  route 4.567ns (75.404%))
+  Logic Levels:           1  (IBUF=1)
+  Clock Path Skew:        5.894ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    5.894ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.186ns  ((TSJ^2 + DJ^2)^1/2) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Discrete Jitter          (DJ):    0.168ns
+    Phase Error              (PE):    0.099ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    C4                                                0.000     0.000 r  UART_TXD_IN (IN)
+                         net (fo=0)                   0.000     0.000    UART_TXD_IN
+    C4                   IBUF (Prop_ibuf_I_O)         1.490     1.490 r  UART_TXD_IN_IBUF_inst/O
+                         net (fo=1, routed)           4.567     6.057    board/soc/fabric/uart/receiver/uart_rx
+    SLICE_X36Y71         FDPE                                         r  board/soc/fabric/uart/receiver/rx_meta_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         1.411     1.411 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           1.162     2.573    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.083     2.656 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           1.639     4.295    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091     4.386 r  board/clock_buffer/O
+                         net (fo=2057, routed)        1.507     5.894    board/soc/fabric/uart/receiver/CLK
+    SLICE_X36Y71         FDPE                                         r  board/soc/fabric/uart/receiver/rx_meta_reg/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 CPU_RESETN
+                            (input port)
+  Destination:            board/reset_generator/chain_reg[0]/CLR
+                            (removal check against rising-edge clock clk_25_unbuffered  {rise@0.000ns fall@20.000ns period=40.000ns})
+  Path Group:             (none)
+  Path Type:              Removal (Min at Fast Process Corner)
+  Data Path Delay:        1.702ns  (logic 0.320ns (18.779%)  route 1.382ns (81.221%))
+  Logic Levels:           2  (IBUF=1 LUT2=1)
+  Clock Path Skew:        2.420ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.420ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Timing Exception:       False Path
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    C12                                               0.000     0.000 r  CPU_RESETN (IN)
+                         net (fo=0)                   0.000     0.000    CPU_RESETN
+    C12                  IBUF (Prop_ibuf_I_O)         0.275     0.275 r  CPU_RESETN_IBUF_inst/O
+                         net (fo=1, routed)           1.091     1.366    board/reset_generator/CPU_RESETN_IBUF
+    SLICE_X0Y101         LUT2 (Prop_lut2_I0_O)        0.045     1.411 f  board/reset_generator/chain[2]_i_1/O
+                         net (fo=3, routed)           0.291     1.702    board/reset_generator/chain[2]_i_1_n_0
+    SLICE_X0Y96          FDCE                                         f  board/reset_generator/chain_reg[0]/CLR
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_25_unbuffered rise edge)
+                                                      0.000     0.000 r  
+    E3                                                0.000     0.000 r  CLK100MHZ (IN)
+                         net (fo=0)                   0.000     0.000    CLK100MHZ
+    E3                   IBUF (Prop_ibuf_I_O)         0.438     0.438 r  CLK100MHZ_IBUF_inst/O
+                         net (fo=1, routed)           0.480     0.918    board/CLK100MHZ_IBUF
+    MMCME2_ADV_X1Y2      MMCME2_ADV (Prop_mmcme2_adv_CLKIN1_CLKOUT0)
+                                                      0.053     0.971 r  board/clock_generator/CLKOUT0
+                         net (fo=1, routed)           0.544     1.514    board/clk_25_unbuffered
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     1.543 r  board/clock_buffer/O
+                         net (fo=2057, routed)        0.877     2.420    board/reset_generator/CLK
+    SLICE_X0Y96          FDCE                                         r  board/reset_generator/chain_reg[0]/C
+
+
+
+
+

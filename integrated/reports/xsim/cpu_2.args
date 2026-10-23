@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_2_simulator.log
+-testplusarg
+PROG=branches
+-testplusarg
+WAIT=0

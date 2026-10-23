@@ -1,0 +1,46 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Oct 25 16:31:57 2026
+| Host         : DESKTOP-ANE7SAU running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/SAI/Downloads/RV32IM_Image_System_Integrated/RV32IM_Image_System/reports/vivado/synthesis_utilization.rpt
+| Design       : top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+|        Instance        |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top                    |            (top) |       3108 |       3060 |      48 |    0 | 1945 |     19 |      0 |          4 |
+|   (top)                |            (top) |          0 |          0 |       0 |    0 |   67 |      0 |      0 |          0 |
+|   board                |     nexys_a7_top |       3108 |       3060 |      48 |    0 | 1878 |     19 |      0 |          4 |
+|     soc                |          g18_soc |       3105 |       3057 |      48 |    0 | 1851 |     19 |      0 |          4 |
+|       fabric           |       g18_fabric |        931 |        931 |       0 |    0 | 1147 |     11 |      0 |          0 |
+|         controller     | frame_controller |        188 |        188 |       0 |    0 |   24 |      0 |      0 |          0 |
+|           (controller) | frame_controller |        166 |        166 |       0 |    0 |   24 |      0 |      0 |          0 |
+|         counters       |    perf_counters |          3 |          3 |       0 |    0 |  128 |      0 |      0 |          0 |
+|         datapath       |  filter_datapath |         97 |         97 |       0 |    0 |   74 |      0 |      0 |          0 |
+|         input_image    |     image_buffer |        108 |        108 |       0 |    0 |    2 |      1 |      0 |          0 |
+|         interconnect   | soc_interconnect |        138 |        138 |       0 |    0 |    4 |      0 |      0 |          0 |
+|         registers      |       accel_regs |        154 |        154 |       0 |    0 |  161 |      0 |      0 |          0 |
+|         scratch        |     scratch_regs |        128 |        128 |       0 |    0 |  544 |      0 |      0 |          0 |
+|         uart           |      uart_periph |        121 |        121 |       0 |    0 |  210 |      0 |      0 |          0 |
+|           rx_fifo      |        uart_fifo |         73 |         73 |       0 |    0 |  142 |      0 |      0 |          0 |
+|       cpu              |      rv32im_core |       2141 |       2093 |      48 |    0 |  703 |      0 |      0 |          4 |
+|         (cpu)          |      rv32im_core |       1346 |       1346 |       0 |    0 |  461 |      0 |      0 |          0 |
+|         muldiv         |       cpu_muldiv |        729 |        729 |       0 |    0 |  242 |      0 |      0 |          4 |
+|         regfile        |      cpu_regfile |         66 |         18 |      48 |    0 |    0 |      0 |      0 |          0 |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+
