@@ -1,0 +1,79 @@
+%Warning-WIDTHTRUNC: sim/tb_filter.v:35:21: Operator ASSIGN expects 2 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   35 |             cfg_mode=post[i*6];cfg_shift=post[i*6+1];cfg_threshold=post[i*6+2];
+      |                     ^
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=0.000
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: sim/tb_filter.v:35:41: Operator ASSIGN expects 5 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   35 |             cfg_mode=post[i*6];cfg_shift=post[i*6+1];cfg_threshold=post[i*6+2];
+      |                                         ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:35:67: Operator ASSIGN expects 16 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   35 |             cfg_mode=post[i*6];cfg_shift=post[i*6+1];cfg_threshold=post[i*6+2];
+      |                                                                   ^
+%Warning-WIDTHEXPAND: sim/tb_filter.v:37:65: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'post_pixel' generates 8 bits.
+                                           : ... note: In instance 'tb_filter'
+   37 |             $sformat(check_name,"post-processing vector %0d",i);check(check_name,post_pixel,post[i*6+5]);
+      |                                                                 ^~~~~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=0.000
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: sim/tb_filter.v:41:21: Operator ASSIGN expects 2 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   41 |             cfg_mode=vectors[i*25];cfg_shift=vectors[i*25+1];cfg_threshold=vectors[i*25+2];
+      |                     ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:41:45: Operator ASSIGN expects 5 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   41 |             cfg_mode=vectors[i*25];cfg_shift=vectors[i*25+1];cfg_threshold=vectors[i*25+2];
+      |                                             ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:41:75: Operator ASSIGN expects 16 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   41 |             cfg_mode=vectors[i*25];cfg_shift=vectors[i*25+1];cfg_threshold=vectors[i*25+2];
+      |                                                                           ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:42:48: Operator ASSIGN expects 8 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   42 |             for(k=0;k<9;k=k+1)cfg_coeff[k*8+:8]=vectors[i*25+3+k];
+      |                                                ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:44:38: Operator ASSIGN expects 4 bits on the Assign RHS, but Assign RHS's VARREF 'k' generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   44 |                 tap_valid=1;tap_index=k;tap_pixel=vectors[i*25+12+k];tap_last=(k==8);
+      |                                      ^
+%Warning-WIDTHTRUNC: sim/tb_filter.v:44:50: Operator ASSIGN expects 8 bits on the Assign RHS, but Assign RHS's ARRAYSEL generates 32 bits.
+                                          : ... note: In instance 'tb_filter'
+   44 |                 tap_valid=1;tap_index=k;tap_pixel=vectors[i*25+12+k];tap_last=(k==8);
+      |                                                  ^
+%Warning-WIDTHEXPAND: sim/tb_filter.v:51:13: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'res_valid' generates 1 bits.
+                                           : ... note: In instance 'tb_filter'
+   51 |             check("result not early",res_valid,check_constants[0]);
+      |             ^~~~~
+%Warning-WIDTHEXPAND: sim/tb_filter.v:53:13: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'res_valid' generates 1 bits.
+                                           : ... note: In instance 'tb_filter'
+   53 |             check("result valid at specified latency",res_valid,check_constants[1]);
+      |             ^~~~~
+%Warning-WIDTHEXPAND: sim/tb_filter.v:54:56: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'res_pixel' generates 8 bits.
+                                           : ... note: In instance 'tb_filter'
+   54 |             $sformat(check_name,"filter output %0d",i);check(check_name,res_pixel,vectors[i*25+21]);
+      |                                                        ^~~~~
+%Warning-WIDTHTRUNC: sim/tb_filter.v:55:13: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's REPLICATE generates 64 bits.
+                                          : ... note: In instance 'tb_filter'
+   55 |             check("signed MAC X",{32'd0,res_sum_x},vectors[i*25+22]);
+      |             ^~~~~
+%Warning-WIDTHTRUNC: sim/tb_filter.v:56:13: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's REPLICATE generates 64 bits.
+                                          : ... note: In instance 'tb_filter'
+   56 |             check("signed MAC Y",{32'd0,res_sum_y},vectors[i*25+23]);
+      |             ^~~~~
+%Warning-WIDTHEXPAND: sim/tb_filter.v:57:28: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'res_valid' generates 1 bits.
+                                           : ... note: In instance 'tb_filter'
+   57 |             @(negedge clk);check("result valid is one pulse",res_valid,check_constants[0]);
+      |                            ^~~~~
+make: Entering directory '/workspace/scratch/8c875f6092dc/integration_work/RV32IM_Image_System/build/filter'
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated_timing.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated_timing.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated_threads.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated_threads.cpp
+python /root/.local/lib/python3.12/site-packages/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtb_filter.cpp Vtb_filter___024root__0.cpp Vtb_filter__main.cpp Vtb_filter__ConstPool__0__Slow.cpp Vtb_filter___024root__Slow.cpp Vtb_filter___024root__0__Slow.cpp Vtb_filter__Syms__Slow.cpp > Vtb_filter__ALL.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o Vtb_filter__ALL.o Vtb_filter__ALL.cpp
+c++    verilated.o verilated_timing.o verilated_threads.o Vtb_filter__ALL.a       -o Vtb_filter
+make: Leaving directory '/workspace/scratch/8c875f6092dc/integration_work/RV32IM_Image_System/build/filter'
+- V e r i l a t i o n   R e p o r t:  rev vUNKNOWN-built20260516-4e853d8
+- Verilator: Built from 2.187 MB sources in 33 modules, into 0.113 MB in 7 C++ files needing 0.002 MB
+- Verilator: Walltime 12.549 s (elab=0.007, cvt=0.014, bld=12.497); cpu 0.055 s on 2 threads; allocated 221.406 MB
