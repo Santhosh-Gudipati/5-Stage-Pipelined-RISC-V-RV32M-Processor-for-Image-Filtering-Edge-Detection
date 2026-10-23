@@ -1,0 +1,47 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Oct 25 16:34:15 2026
+| Host         : DESKTOP-ANE7SAU running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/Users/SAI/Downloads/RV32IM_Image_System_Integrated/RV32IM_Image_System/reports/vivado/routed_utilization.rpt
+| Design       : top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+|        Instance        |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top                    |            (top) |       3015 |       2971 |      44 |    0 | 1946 |     19 |      0 |          4 |
+|   (top)                |            (top) |          0 |          0 |       0 |    0 |   67 |      0 |      0 |          0 |
+|   board                |     nexys_a7_top |       3015 |       2971 |      44 |    0 | 1879 |     19 |      0 |          4 |
+|     soc                |          g18_soc |       3012 |       2968 |      44 |    0 | 1852 |     19 |      0 |          4 |
+|       fabric           |       g18_fabric |        911 |        911 |       0 |    0 | 1148 |     11 |      0 |          0 |
+|         controller     | frame_controller |        184 |        184 |       0 |    0 |   24 |      0 |      0 |          0 |
+|           (controller) | frame_controller |        162 |        162 |       0 |    0 |   24 |      0 |      0 |          0 |
+|         counters       |    perf_counters |          3 |          3 |       0 |    0 |  128 |      0 |      0 |          0 |
+|         datapath       |  filter_datapath |         97 |         97 |       0 |    0 |   74 |      0 |      0 |          0 |
+|         input_image    |     image_buffer |        105 |        105 |       0 |    0 |    2 |      1 |      0 |          0 |
+|         interconnect   | soc_interconnect |        138 |        138 |       0 |    0 |    4 |      0 |      0 |          0 |
+|         registers      |       accel_regs |        154 |        154 |       0 |    0 |  161 |      0 |      0 |          0 |
+|         scratch        |     scratch_regs |        128 |        128 |       0 |    0 |  545 |      0 |      0 |          0 |
+|         uart           |      uart_periph |        109 |        109 |       0 |    0 |  210 |      0 |      0 |          0 |
+|           rx_fifo      |        uart_fifo |         65 |         65 |       0 |    0 |  142 |      0 |      0 |          0 |
+|       cpu              |      rv32im_core |       2078 |       2034 |      44 |    0 |  703 |      0 |      0 |          4 |
+|         (cpu)          |      rv32im_core |       1314 |       1314 |       0 |    0 |  461 |      0 |      0 |          0 |
+|         muldiv         |       cpu_muldiv |        722 |        722 |       0 |    0 |  242 |      0 |      0 |          4 |
+|         regfile        |      cpu_regfile |         62 |         18 |      44 |    0 |    0 |      0 |      0 |          0 |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
