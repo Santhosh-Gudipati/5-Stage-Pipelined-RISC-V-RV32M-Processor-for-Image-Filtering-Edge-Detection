@@ -1,0 +1,10 @@
+PASS: integrated CPU halts on invalid memory
+PASS: integrated fault code
+PASS: integrated precise fault PC
+PASS: older instructions retire
+PASS: fault does not mark firmware ready
+Total tests: 5, Passed: 5, Failed: 0
+- sim/check.vh:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 840ns; walltime 0.000 s; speed 2.891 ms/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 7 MB
