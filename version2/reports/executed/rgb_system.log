@@ -1,0 +1,12 @@
+UART TEST DIVIDER=217; board divider=217; system clock=25 MHz
+MEASURE RGB boot_clocks=1256507
+MEASURE RGB run=0 mode=0 shift=0 threshold=128 software_cycles=1072469 accelerator_cycles=139899 path_cycles=139940 pixel_mismatches=0 sample_mismatches=0
+MEASURE RGB run=1 mode=1 shift=0 threshold=128 software_cycles=1068957 accelerator_cycles=139899 path_cycles=139940 pixel_mismatches=0 sample_mismatches=0
+MEASURE RGB run=2 mode=2 shift=0 threshold=128 software_cycles=419526 accelerator_cycles=156283 path_cycles=156327 pixel_mismatches=0 sample_mismatches=0
+MEASURE RGB run=3 mode=3 shift=3 threshold=128 software_cycles=1071400 accelerator_cycles=139899 path_cycles=139965 pixel_mismatches=0 sample_mismatches=0
+MEASURE RGB run=4 mode=3 shift=0 threshold=128 software_cycles=1072436 accelerator_cycles=139899 path_cycles=139965 pixel_mismatches=0 sample_mismatches=0
+Total tests: 529020, Passed: 529020, Failed: 0
+- sim/tb_rgb_system.v:33: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.38
+- Verilator: $finish at 13s; walltime 285.790 s; speed 44.982 ms/s
+- Verilator: cpu 285.689 s on 1 threads; alloced 65 MB

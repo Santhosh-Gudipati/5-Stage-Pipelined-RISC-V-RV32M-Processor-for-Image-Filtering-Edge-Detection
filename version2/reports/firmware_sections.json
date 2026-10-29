@@ -1,0 +1,17 @@
+[
+  {
+    "section": ".text",
+    "address": "0x0",
+    "bytes": 4752
+  },
+  {
+    "section": ".rodata",
+    "address": "0x10000",
+    "bytes": 210
+  },
+  {
+    "section": ".bss",
+    "address": "0x100d4",
+    "bytes": 4136
+  }
+]

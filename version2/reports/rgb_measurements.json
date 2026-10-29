@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Gaussian",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "software_cycles": 1072469,
+    "accelerator_cycles": 139899,
+    "path_cycles": 139940,
+    "control_overhead_cycles": 41,
+    "compute_path_speedup": 7.663777333142775,
+    "pixel_mismatches": 0,
+    "channel_mismatches": 0
+  },
+  {
+    "name": "Sharpen",
+    "mode": 1,
+    "shift": 0,
+    "threshold": 128,
+    "software_cycles": 1068957,
+    "accelerator_cycles": 139899,
+    "path_cycles": 139940,
+    "control_overhead_cycles": 41,
+    "compute_path_speedup": 7.638680863227098,
+    "pixel_mismatches": 0,
+    "channel_mismatches": 0
+  },
+  {
+    "name": "Luminance Sobel",
+    "mode": 2,
+    "shift": 0,
+    "threshold": 128,
+    "software_cycles": 419526,
+    "accelerator_cycles": 156283,
+    "path_cycles": 156327,
+    "control_overhead_cycles": 44,
+    "compute_path_speedup": 2.683643900285939,
+    "pixel_mismatches": 0,
+    "channel_mismatches": 0
+  },
+  {
+    "name": "Signed custom (shift 3)",
+    "mode": 3,
+    "shift": 3,
+    "threshold": 128,
+    "software_cycles": 1071400,
+    "accelerator_cycles": 139899,
+    "path_cycles": 139965,
+    "control_overhead_cycles": 66,
+    "compute_path_speedup": 7.654770835566034,
+    "pixel_mismatches": 0,
+    "channel_mismatches": 0
+  },
+  {
+    "name": "Identity custom",
+    "mode": 3,
+    "shift": 0,
+    "threshold": 128,
+    "software_cycles": 1072436,
+    "accelerator_cycles": 139899,
+    "path_cycles": 139965,
+    "control_overhead_cycles": 66,
+    "compute_path_speedup": 7.66217268602865,
+    "pixel_mismatches": 0,
+    "channel_mismatches": 0
+  }
+]

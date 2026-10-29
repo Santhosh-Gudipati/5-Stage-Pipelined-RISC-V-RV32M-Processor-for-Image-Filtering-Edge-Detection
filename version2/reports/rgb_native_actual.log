@@ -1,0 +1,17 @@
+PASS RGB C/oracle: gaussian
+PASS RGB C/oracle: sharpen
+PASS RGB C/oracle: sharpen_shift
+PASS RGB C/oracle: sobel
+PASS RGB C/oracle: sobel_zero
+PASS RGB C/oracle: sobel_high
+PASS RGB C/oracle: identity
+PASS RGB C/oracle: custom_signed
+PASS RGB C/oracle: custom_negative
+PASS RGB C/oracle: custom_positive
+PASS RGB C/oracle: shift31
+PASS RGB C/oracle: constant
+PASS RGB C/oracle: isolate0
+PASS RGB C/oracle: isolate1
+PASS RGB C/oracle: isolate2
+PASS RGB C/oracle: white_sobel
+PASS RGB native C and golden reproduction: 196608 output samples
