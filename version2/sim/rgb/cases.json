@@ -1,0 +1,290 @@
+[
+  {
+    "index": 0,
+    "name": "gaussian",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 1,
+    "name": "sharpen",
+    "mode": 1,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 2,
+    "name": "sharpen_shift",
+    "mode": 1,
+    "shift": 2,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 3,
+    "name": "sobel",
+    "mode": 2,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 4,
+    "name": "sobel_zero",
+    "mode": 2,
+    "shift": 0,
+    "threshold": 0,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 5,
+    "name": "sobel_high",
+    "mode": 2,
+    "shift": 0,
+    "threshold": 2040,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 6,
+    "name": "identity",
+    "mode": 3,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 7,
+    "name": "custom_signed",
+    "mode": 3,
+    "shift": 3,
+    "threshold": 128,
+    "coeffs": [
+      -1,
+      2,
+      -1,
+      2,
+      5,
+      2,
+      -1,
+      2,
+      -1
+    ]
+  },
+  {
+    "index": 8,
+    "name": "custom_negative",
+    "mode": 3,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      -128,
+      -128,
+      -128,
+      -128,
+      -128,
+      -128,
+      -128,
+      -128,
+      -128
+    ]
+  },
+  {
+    "index": 9,
+    "name": "custom_positive",
+    "mode": 3,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127
+    ]
+  },
+  {
+    "index": 10,
+    "name": "shift31",
+    "mode": 3,
+    "shift": 31,
+    "threshold": 128,
+    "coeffs": [
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127
+    ]
+  },
+  {
+    "index": 11,
+    "name": "constant",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 12,
+    "name": "isolate0",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 13,
+    "name": "isolate1",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 14,
+    "name": "isolate2",
+    "mode": 0,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "index": 15,
+    "name": "white_sobel",
+    "mode": 2,
+    "shift": 0,
+    "threshold": 128,
+    "coeffs": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]
