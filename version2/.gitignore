@@ -1,0 +1,7 @@
+build/
+.Xil/
+xsim.dir/
+*.vcd
+*.wdb
+*.jou
+__pycache__/

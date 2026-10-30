@@ -1,0 +1,54 @@
+--- original/firmware/tests/test_native.c
++++ integrated/firmware/tests/test_native.c
+@@ -44,8 +44,9 @@
+         exit(1);
+     }
+     for (int i = 0; i < 4096; i++) {
+-        int value;
+-        if (fscanf(file, "%d", &value) != 1) {
++        // [INTEGRATION CHANGE] Read hex pixels | enforce one-hex-value-per-line golden format | original: int value; fscanf(file, "%d", &value)
++        unsigned value;
++        if (fscanf(file, "%x", &value) != 1) {
+             printf("FAIL native_tests: %s is too short\n", path);
+             exit(1);
+         }
+@@ -103,7 +104,8 @@
+ static void test_scalars(void)
+ {
+     char path[512];
+-    snprintf(path, sizeof(path), "%s/scalars.txt", data_dir);
++    // [INTEGRATION CHANGE] Select flat hex scalar data | follow the golden format | original: snprintf(path, sizeof(path), "%s/scalars.txt", data_dir);
++    snprintf(path, sizeof(path), "%s/scalars.mem", data_dir);
+     FILE *file = fopen(path, "r");
+     if (file == NULL) {
+         printf("FAIL native_tests: cannot open %s\n", path);
+@@ -115,17 +117,18 @@
+ 
+     const int32_t a[8] = { 3, -7, 12, -1, 25, -30, 8, -4 };
+     const int32_t b[8] = { -2, 5, 9, -11, 4, 7, -6, 13 };
+-    char word[16];
+-    long first;
+-    long second;
+-    while (fscanf(file, "%15s %ld", word, &first) == 2) {
+-        if (strcmp(word, "dot") == 0) {
+-            CHECK(dot_product(a, b, 8) == first, "dot product %d, expected %ld",
+-                  dot_product(a, b, 8), first);
+-        } else if (fscanf(file, "%ld", &second) == 1) {
+-            int32_t mean = image_mean(IMG_IN, 4096, (int32_t)first);
+-            CHECK(mean == second, "mean with divisor %ld = %d, expected %ld", first, mean, second);
+-        }
++    // [INTEGRATION CHANGE] Read flat hex scalar goldens | same values without mixed decimal/text records | original: while (fscanf(file, "%15s %ld", word, &first) == 2)
++    unsigned golden[9];
++    for (int i = 0; i < 9; i++) {
++        if (fscanf(file, "%x", &golden[i]) != 1) {
++            printf("FAIL native_tests: truncated scalar golden file\n");
++            exit(1);
++        }
++    }
++    CHECK((uint32_t)dot_product(a, b, 8) == golden[0], "dot product mismatch");
++    for (int i = 1; i < 9; i += 2) {
++        int32_t mean = image_mean(IMG_IN, 4096, (int32_t)golden[i]);
++        CHECK((uint32_t)mean == golden[i+1], "mean with divisor %u mismatch", golden[i]);
+     }
+     fclose(file);
+ }

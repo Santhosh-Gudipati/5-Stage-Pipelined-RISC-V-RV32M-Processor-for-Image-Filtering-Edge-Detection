@@ -1,0 +1,137 @@
+{
+  "rtl/Santhosh/cpu_muldiv.v": {
+    "owner": "Santhosh",
+    "sha256": "43a98d4f05d2ab67d9210931b0d6f745b3cec0c764ed16c81313381df46ef092",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_muldiv.v"
+  },
+  "rtl/Santhosh/cpu_hazard_unit.v": {
+    "owner": "Santhosh",
+    "sha256": "533193d2802d83be41a45eb966588c3932ca66a15f58dca8041d7dac929e81b0",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_hazard_unit.v"
+  },
+  "rtl/Santhosh/cpu_load_store.v": {
+    "owner": "Santhosh",
+    "sha256": "bbd2641f4de47d6b25d7fc726cafcb3384a031a420d83e072f564948c61f3617",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_load_store.v"
+  },
+  "rtl/Santhosh/cpu_branch_unit.v": {
+    "owner": "Santhosh",
+    "sha256": "d7b891f4a761b9d7ad0725a25317b5e52b07a2416092194766d865c96ebc5359",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_branch_unit.v"
+  },
+  "rtl/Santhosh/cpu_regfile.v": {
+    "owner": "Santhosh",
+    "sha256": "48f48e3855cf6052ddc83f67ae3245615c8784d719c02307d78bb0b308bd4ca5",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_regfile.v"
+  },
+  "rtl/Santhosh/cpu_alu.v": {
+    "owner": "Santhosh",
+    "sha256": "33aad304b75230edab183a28b58ee1653abc83883ca55de033a6e40e8f2d0aed",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_alu.v"
+  },
+  "rtl/Santhosh/cpu_decoder.v": {
+    "owner": "Santhosh",
+    "sha256": "0cd2e69ef3a0f423df1343db4ef65ca60291852b35fbbff471f5e87fdaff9048",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_decoder.v"
+  },
+  "rtl/Santhosh/cpu_defs.vh": {
+    "owner": "Santhosh",
+    "sha256": "f97d9e5dc668a74c0966e516a634f1901dd41a6d99b4dc28d62d464da0185436",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/cpu_defs.vh"
+  },
+  "rtl/Santhosh/rv32im_core.v": {
+    "owner": "Santhosh",
+    "sha256": "db348ec5854742b7a574cf58335c1ab7aac6395d793ff68e9f65e1847d3987cd",
+    "source": "integration_work/originals/Santhosh/Santhosh_CPU/rtl/rv32im_core.v"
+  },
+  "rtl/Abhishek/filter_postproc.v": {
+    "owner": "Abhishek",
+    "sha256": "21f089c8381829e704a6531237c907161392c086e64b0b0c67ee93ab64517554",
+    "source": "integration_work/originals/Abhishek/Abhishek_Filter_Datapath/rtl/filter_postproc.v"
+  },
+  "rtl/Abhishek/filter_kernel_rom.v": {
+    "owner": "Abhishek",
+    "sha256": "d5b3cfb06cb800e3e0b7647f5d518e83eca56acedeeff33ba476d878863f7f23",
+    "source": "integration_work/originals/Abhishek/Abhishek_Filter_Datapath/rtl/filter_kernel_rom.v"
+  },
+  "rtl/Abhishek/filter_datapath.v": {
+    "owner": "Abhishek",
+    "sha256": "7959718b56e8bd0dbe0e56147d4b491cbd429c0ec5b72dc542aac0cfdc5b8c99",
+    "source": "integration_work/originals/Abhishek/Abhishek_Filter_Datapath/rtl/filter_datapath.v"
+  },
+  "rtl/Abhishek/filter_mac.v": {
+    "owner": "Abhishek",
+    "sha256": "aaddf6faf2175b86735526286f2ab109d03d7a270d30ec4476b5d53a45ee90d0",
+    "source": "integration_work/originals/Abhishek/Abhishek_Filter_Datapath/rtl/filter_mac.v"
+  },
+  "rtl/Gowtham/word_ram.v": {
+    "owner": "Gowtham",
+    "sha256": "b0a1023fb4a84e95e929d74101808811b1208f143a8ce63f3e0a1be07a99da47",
+    "source": "integration_work/originals/Gowtham/Gowtham_Memory_Controller/rtl/word_ram.v"
+  },
+  "rtl/Gowtham/image_buffer.v": {
+    "owner": "Gowtham",
+    "sha256": "f4616fd117e691703b741b1e77d653a63d54a6d2224d794b06ed85e9a5c15acf",
+    "source": "integration_work/originals/Gowtham/Gowtham_Memory_Controller/rtl/image_buffer.v"
+  },
+  "rtl/Gowtham/neighbor_addr.v": {
+    "owner": "Gowtham",
+    "sha256": "59ea28b3b9326525de3256a3a21970bd271914daa3c5bd7187e60d596f4d8546",
+    "source": "integration_work/originals/Gowtham/Gowtham_Memory_Controller/rtl/neighbor_addr.v"
+  },
+  "rtl/Gowtham/frame_controller.v": {
+    "owner": "Gowtham",
+    "sha256": "c30f954035c759e8debd17d4dd29fdfc6b3a326bdd3c40d9c546df1fd4d32bfa",
+    "source": "integration_work/originals/Gowtham/Gowtham_Memory_Controller/rtl/frame_controller.v"
+  },
+  "rtl/Srinivas/accel_regs.v": {
+    "owner": "Srinivas",
+    "sha256": "b40287d711110e7737ffbeffe18def9d1b2c2b306f62f9b2d4e71fa3785088f2",
+    "source": "integration_work/originals/Srinivas/Srinivas_MMIO_Firmware/rtl/accel_regs.v"
+  },
+  "rtl/Srinivas/scratch_regs.v": {
+    "owner": "Srinivas",
+    "sha256": "8cff65f55f2ce4267c70b11e2d80936c1e9affe6fc24aa51ce161a6a8cf80973",
+    "source": "integration_work/originals/Srinivas/Srinivas_MMIO_Firmware/rtl/scratch_regs.v"
+  },
+  "rtl/Srinivas/perf_counters.v": {
+    "owner": "Srinivas",
+    "sha256": "c77feec09e2467e4d9d92b6a0d171c84616fada0a8f87a6c0aa4fa390a86f5fc",
+    "source": "integration_work/originals/Srinivas/Srinivas_MMIO_Firmware/rtl/perf_counters.v"
+  },
+  "rtl/Srinivas/soc_interconnect.v": {
+    "owner": "Srinivas",
+    "sha256": "c4d555e2940df2baefc5aff7c704107aeb6500cb24a57d2763c8a6d359657d02",
+    "source": "integration_work/originals/Srinivas/Srinivas_MMIO_Firmware/rtl/soc_interconnect.v"
+  },
+  "rtl/Nachekketh/uart_tx.v": {
+    "owner": "Nachekketh",
+    "sha256": "24d249638493e076c3699bbc128c6a8581106c20126ebf1ef4e04965974ee94a",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/uart_tx.v"
+  },
+  "rtl/Nachekketh/uart_periph.v": {
+    "owner": "Nachekketh",
+    "sha256": "f0dda2f8ff46069f50e8a613b8e7dc1ba16f99d68884b070f5511ee123f6178c",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/uart_periph.v"
+  },
+  "rtl/Nachekketh/uart_fifo.v": {
+    "owner": "Nachekketh",
+    "sha256": "371c12febec33221a607c06168a28951b9f11dc77d852c9b6c1d298c44d15dd9",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/uart_fifo.v"
+  },
+  "rtl/Nachekketh/uart_rx.v": {
+    "owner": "Nachekketh",
+    "sha256": "14e8d08052bca53d60d66a58eff456c89fb56ea06e6c00f35ee926e0f1835c4c",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/uart_rx.v"
+  },
+  "rtl/Nachekketh/board/reset_sync.v": {
+    "owner": "Nachekketh",
+    "sha256": "476c95dc2613db6cba2defa7bde9bc846ba848ef9bf0315a4f0bd4095da77e7e",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/board/reset_sync.v"
+  },
+  "rtl/Nachekketh/board/nexys_a7_top.v": {
+    "owner": "Nachekketh",
+    "sha256": "9c222837045d2b0d6fc1a10155db527d16271166cfba1b30fbd8bca962f8b555",
+    "source": "integration_work/originals/Nachekketh/Nachekketh_UART_Board_Host/rtl/board/nexys_a7_top.v"
+  }
+}
