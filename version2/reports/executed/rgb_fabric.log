@@ -1,0 +1,21 @@
+MEASURE RGB case=0 mode=0 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=1 mode=1 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=2 mode=1 shift=2 threshold=128 busy_cycles=139899
+MEASURE RGB case=3 mode=2 shift=0 threshold=128 busy_cycles=156283
+MEASURE RGB case=4 mode=2 shift=0 threshold=0 busy_cycles=156283
+MEASURE RGB case=5 mode=2 shift=0 threshold=2040 busy_cycles=156283
+MEASURE RGB case=6 mode=3 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=7 mode=3 shift=3 threshold=128 busy_cycles=139899
+MEASURE RGB case=8 mode=3 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=9 mode=3 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=10 mode=3 shift=31 threshold=128 busy_cycles=139899
+MEASURE RGB case=11 mode=0 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=12 mode=0 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=13 mode=0 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=14 mode=0 shift=0 threshold=128 busy_cycles=139899
+MEASURE RGB case=15 mode=2 shift=0 threshold=128 busy_cycles=156283
+Total tests: 1131117, Passed: 1131117, Failed: 0
+- sim/tb_rgb_fabric.v:38: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.38
+- Verilator: $finish at 106ms; walltime 3.386 s; speed 32.591 ms/s
+- Verilator: cpu 3.248 s on 1 threads; alloced 65 MB

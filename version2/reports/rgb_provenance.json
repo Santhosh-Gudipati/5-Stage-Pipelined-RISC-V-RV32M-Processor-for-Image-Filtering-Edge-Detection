@@ -1,0 +1,31 @@
+{
+  "source_archive": "RV32IM_Image_System_Integrated.zip",
+  "source_archive_sha256": "016b51ccac71f9e8a5c3bf9da7e7df83e7cfba9525cd40564f60d2082f29176b",
+  "firmware_elf_sha256": "f5acdde5716b4c5649c193454e26e3f22052f013cfbb40b78bf65a45eb13bec4",
+  "unchanged_core_and_filter_files": [
+    "rtl/Gowtham/frame_controller.v",
+    "rtl/Gowtham/neighbor_addr.v",
+    "rtl/Abhishek/filter_datapath.v",
+    "rtl/Abhishek/filter_kernel_rom.v",
+    "rtl/Abhishek/filter_mac.v",
+    "rtl/Abhishek/filter_postproc.v",
+    "constraints/nexys_a7_100t.xdc",
+    "rtl/Santhosh/cpu_regfile.v",
+    "rtl/Santhosh/cpu_branch_unit.v",
+    "rtl/Santhosh/rv32im_core.v",
+    "rtl/Santhosh/cpu_hazard_unit.v",
+    "rtl/Santhosh/cpu_alu.v",
+    "rtl/Santhosh/cpu_muldiv.v",
+    "rtl/Santhosh/cpu_defs.vh",
+    "rtl/Santhosh/cpu_load_store.v",
+    "rtl/Santhosh/cpu_decoder.v"
+  ],
+  "verification_summary": "Total tests: 69, Passed: 69, Failed: 0",
+  "physical_fpga_status": "NOT RUN: Vivado/XSim, synthesis, routed timing, bitstream and board",
+  "watchdog_hotfix": {
+    "scope": "system testbench timeouts only; no design RTL or firmware change",
+    "portable_validation": "both real benches advanced through reset to 3981 ns in bounded Verilator smoke",
+    "XSim_RGB_fabric": "user reported 1131117 checks passed",
+    "XSim_RGB_system": "retry pending after time-zero watchdog fix"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "verilator_wheel": "5.38.0",
+  "ziglang_wheel": "0.13.0",
+  "verilator_banner": "rev UNKNOWN.REV",
+  "vivado": "UNAVAILABLE; XSim, synthesis, STA, bitstream and board NOT RUN",
+  "clock_hz": 25000000,
+  "uart_divider": 217,
+  "uart_format": "115200 8N1",
+  "accelerated_uart_used_in_published_integration": false
+}

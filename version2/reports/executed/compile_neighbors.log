@@ -1,0 +1,6 @@
+make: Entering directory '/workspace/scratch/7faf1247c65c/rgb-work/RV32IM_Image_System_RGB/build/neighbors'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/workspace/scratch/7faf1247c65c/rgb-work/RV32IM_Image_System_RGB/build/neighbors'
+- V e r i l a t i o n   R e p o r t:  rev UNKNOWN.REV
+- Verilator: Built from 0.000 MB sources in 0 modules, into 0.000 MB in 0 C++ files needing 0.000 MB
+- Verilator: Walltime 0.020 s (elab=0.000, cvt=0.000, bld=0.019); cpu 0.001 s on 2 threads; alloced 8.055 MB

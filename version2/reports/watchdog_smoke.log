@@ -1,0 +1,6 @@
+UART TEST DIVIDER=217; board divider=217; system clock=25 MHz
+PASS watchdog smoke: both real testbenches advanced past reset to 3981000; no time-zero timeout
+- /workspace/scratch/7faf1247c65c/watchdog-validation/tb_timeout_smoke.v:12: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.38
+- Verilator: $finish at 4us; walltime 0.025 s; speed 157.418 us/s
+- Verilator: cpu 0.025 s on 1 threads; alloced 66 MB
