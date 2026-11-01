@@ -1,0 +1,15 @@
+stored_gauss stored 0 0 128 1 2 1 2 4 2 1 2 1
+stored_sharp stored 1 0 128 1 2 1 2 4 2 1 2 1
+stored_sobel stored 2 0 128 1 2 1 2 4 2 1 2 1
+noise_gauss noise 0 0 128 1 2 1 2 4 2 1 2 1
+noise_sharp noise 1 0 128 1 2 1 2 4 2 1 2 1
+noise_sobel noise 2 0 128 1 2 1 2 4 2 1 2 1
+edges_gauss edges 0 0 128 1 2 1 2 4 2 1 2 1
+edges_sharp edges 1 0 128 1 2 1 2 4 2 1 2 1
+edges_sobel edges 2 0 128 1 2 1 2 4 2 1 2 1
+noise_sobel_t0 noise 2 0 0 1 2 1 2 4 2 1 2 1
+noise_sobel_t2040 noise 2 0 2040 1 2 1 2 4 2 1 2 1
+noise_custom_neg noise 3 3 0 -128 127 -3 7 -1 0 5 -64 100
+noise_custom_big noise 3 0 0 127 127 127 127 127 127 127 127 127
+noise_custom_shift31 noise 3 31 0 -128 -128 -128 -128 -128 -128 -128 -128 -128
+edges_sharp_shift2 edges 1 2 0 1 2 1 2 4 2 1 2 1

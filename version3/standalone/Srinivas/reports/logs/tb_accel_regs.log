@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/srinivas/contracts -I /home/user/g18/srinivas/rtl -s tb_accel_regs -o /home/user/g18/srinivas/build/tb_accel_regs/tb_accel_regs.vvp /home/user/g18/srinivas/rtl/accel_regs.v /home/user/g18/srinivas/sim/models/accel_ctrl_model.v /home/user/g18/srinivas/sim/tb_accel_regs.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/srinivas/build/tb_accel_regs/tb_accel_regs.vvp
+COVER accel_regs register_checks=72 frames=4
+PASS tb_accel_regs: permissions, ranges, lock, sticky flags, START/BUSY/DONE and CYCLES correct
+/home/user/g18/srinivas/sim/tb_accel_regs.v:252: $finish called at 18280000 (1ps)
+[exit code 0]
+

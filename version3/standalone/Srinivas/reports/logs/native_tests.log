@@ -1,0 +1,8 @@
+$ /usr/bin/python3 scripts/native_tests.py
+COVER software_filter cases=15 (Gaussian, sharpen, Sobel, custom)
+COVER driver runs=16 timeout=1 busy=1 config_error=1 injected_mismatches=5
+COVER protocol commands=P,T,U,F,R(custom),R(gauss),ERR1(1),ERR1(1),ERR1(2) bytes_out=16512
+COVER native checks=190
+PASS native_tests: 190 checks (workloads, driver, protocol, start-up) on the native mock
+[exit code 0]
+
