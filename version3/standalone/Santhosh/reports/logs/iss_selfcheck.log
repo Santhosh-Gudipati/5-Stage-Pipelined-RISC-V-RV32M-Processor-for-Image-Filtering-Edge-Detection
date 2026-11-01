@@ -1,0 +1,4 @@
+$ /usr/bin/python3 reference/rv32im_iss.py
+PASS iss_selfcheck: RV32M results match the specification examples
+[exit code 0]
+

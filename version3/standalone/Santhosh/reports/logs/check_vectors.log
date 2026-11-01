@@ -1,0 +1,33 @@
+$ /usr/bin/python3 scripts/check_vectors.py
+  arith                            41 instructions, ends with fault 6
+  memory                           40 instructions, ends with fault 6
+  branches                        111 instructions, ends with fault 6
+  muldiv                          685 instructions, ends with fault 6
+  hazards                          60 instructions, ends with fault 6
+  random                         4120 instructions, ends with fault 6
+  fault_illegal_zero                4 instructions, ends with fault 1
+  fault_illegal_funct7              4 instructions, ends with fault 1
+  fault_illegal_load                4 instructions, ends with fault 1
+  fault_illegal_branch              4 instructions, ends with fault 1
+  fault_illegal_csr                 4 instructions, ends with fault 1
+  fault_illegal_fencei              4 instructions, ends with fault 1
+  fault_illegal_slli                4 instructions, ends with fault 1
+  fault_ecall                       4 instructions, ends with fault 5
+  fault_ebreak                      4 instructions, ends with fault 6
+  fault_misaligned_lw               4 instructions, ends with fault 3
+  fault_misaligned_lh               4 instructions, ends with fault 3
+  fault_misaligned_sw               4 instructions, ends with fault 3
+  fault_misaligned_sh               4 instructions, ends with fault 3
+  fault_misaligned_jalr             6 instructions, ends with fault 2
+  fault_misaligned_branch           4 instructions, ends with fault 2
+  fault_misaligned_jal              4 instructions, ends with fault 2
+  fault_bus_load                    5 instructions, ends with fault 4
+  fault_bus_store                   5 instructions, ends with fault 4
+  fault_bus_after_div               7 instructions, ends with fault 4
+  fault_illegal_after_load          5 instructions, ends with fault 1
+  fault_load_then_illegal_use       6 instructions, ends with fault 1
+Generated 27 programs in /tmp/tmp41g86j82/programs
+Generated muldiv_vectors.txt: 4768 vectors
+PASS check_vectors: 137 program/vector files reproduce exactly from the reference
+[exit code 0]
+
