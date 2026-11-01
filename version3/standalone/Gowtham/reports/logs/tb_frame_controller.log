@@ -1,0 +1,15 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/gowtham/contracts -I /home/user/g18/gowtham/rtl -s tb_frame_controller -o /home/user/g18/gowtham/build/tb_frame_controller/tb_frame_controller.vvp /home/user/g18/gowtham/rtl/neighbor_addr.v /home/user/g18/gowtham/rtl/frame_controller.v /home/user/g18/gowtham/rtl/image_buffer.v /home/user/g18/gowtham/sim/models/datapath_model.v /home/user/g18/gowtham/sim/tb_frame_controller.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/gowtham/build/tb_frame_controller/tb_frame_controller.vvp
+  frame random: 46632 busy cycles, CPU waited 46632 cycles
+  frame gradient: 46632 busy cycles, CPU waited 46632 cycles
+  frame gradient-again: 46632 busy cycles, CPU waited 46632 cycles
+  frame constant: 46632 busy cycles, CPU waited 46632 cycles
+  frame index: 46632 busy cycles, CPU waited 46632 cycles
+COVER frames=5 images=random,gradient,constant,index start_while_busy=1 restart_after_done=1 reset_mid_frame=1
+COVER busy_cycles_per_frame=46632 throughput=0.087 pixels/cycle
+PASS tb_frame_controller: 5 frames correct (order, neighbours, borders, done, timing, lock, reset)
+/home/user/g18/gowtham/sim/tb_frame_controller.v:410: $finish called at 10499680000 (1ps)
+[exit code 0]
+
