@@ -1,0 +1,6 @@
+$ /usr/bin/python3 scripts/check_vectors.py
+Generated datapath_vectors.txt: 4623 windows
+Generated postproc_vectors.txt: 14636 cases
+PASS check_vectors: 2 vector files reproduce exactly from the oracle
+[exit code 0]
+

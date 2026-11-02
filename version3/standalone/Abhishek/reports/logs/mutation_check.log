@@ -1,0 +1,10 @@
+$ /usr/bin/python3 scripts/mutation_check.py
+  mutant 1: Sobel threshold uses > instead of >=               -> detected
+  mutant 2: logical shift instead of arithmetic shift          -> detected
+  mutant 3: pixel treated as signed                            -> detected
+  mutant 4: Gaussian centre weight 2 instead of 4              -> detected
+  mutant 5: result latency wrong (window flag never set)       -> detected
+  mutant 6: Sobel Gy kernel sign flipped                       -> detected
+PASS mutation_check: all 6 injected bugs were detected
+[exit code 0]
+
