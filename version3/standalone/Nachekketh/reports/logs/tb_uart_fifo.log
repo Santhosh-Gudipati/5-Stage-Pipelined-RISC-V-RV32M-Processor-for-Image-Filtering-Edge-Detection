@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/nachekketh/contracts -I /home/user/g18/nachekketh/rtl -s tb_uart_fifo -o /home/user/g18/nachekketh/build/tb_uart_fifo/tb_uart_fifo.vvp /home/user/g18/nachekketh/rtl/uart_fifo.v /home/user/g18/nachekketh/sim/tb_uart_fifo.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/nachekketh/build/tb_uart_fifo/tb_uart_fifo.vvp
+COVER fifo full_cycles=921 dropped_pushes=226 push_pop_when_full=211
+PASS tb_uart_fifo: boundaries, overflow, flush, reset and 20000 random cycles correct
+/home/user/g18/nachekketh/sim/tb_uart_fifo.v:152: $finish called at 802240000 (1ps)
+[exit code 0]
+

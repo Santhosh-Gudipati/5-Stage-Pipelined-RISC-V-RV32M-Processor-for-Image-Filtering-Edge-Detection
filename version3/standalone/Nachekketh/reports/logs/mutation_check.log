@@ -1,0 +1,11 @@
+$ /usr/bin/python3 scripts/mutation_check.py
+  mutant 1: receiver takes data bits MSB first                 -> detected
+  mutant 2: transmitter sends a 9-bit frame                    -> detected
+  mutant 3: stop bit not checked                               -> detected
+  mutant 4: single sample instead of majority vote             -> detected
+  mutant 5: FIFO accepts a push when full                      -> detected
+  mutant 6: RX read does not wait on empty FIFO                -> detected
+  mutant 7: overflow flag not sticky                           -> detected
+PASS mutation_check: all 7 injected bugs were detected
+[exit code 0]
+

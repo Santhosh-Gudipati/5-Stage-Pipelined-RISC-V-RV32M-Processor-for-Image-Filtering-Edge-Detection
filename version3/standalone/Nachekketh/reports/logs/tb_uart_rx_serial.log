@@ -1,0 +1,10 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/nachekketh/contracts -I /home/user/g18/nachekketh/rtl -s tb_uart_rx_serial -o /home/user/g18/nachekketh/build/tb_uart_rx_serial/tb_uart_rx_serial.vvp /home/user/g18/nachekketh/rtl/uart_rx.v /home/user/g18/nachekketh/sim/tb_uart_rx_serial.v
+/home/user/g18/nachekketh/sim/tb_uart_rx_serial.v:86: vvp.tgt sorry: procedural continuous assignments are not yet fully supported. The RHS of this assignment will only be evaluated once, at the time the assignment statement is executed.
+[exit code 0]
+
+$ vvp -n /home/user/g18/nachekketh/build/tb_uart_rx_serial/tb_uart_rx_serial.vvp
+COVER rx_serial bytes=834 baud_offsets=0,+2.5,-2.5 percent glitch=1 false_start=1 data_bit_spikes=192 framing_errors=1 reset_mid_frame=1
+PASS tb_uart_rx_serial: 834 bytes (256 values at 3 baud offsets, 64 with noise spikes, 2 after recovery), glitches rejected, framing error recovered
+/home/user/g18/nachekketh/sim/tb_uart_rx_serial.v:201: $finish called at 80155338692 (1ps)
+[exit code 0]
+

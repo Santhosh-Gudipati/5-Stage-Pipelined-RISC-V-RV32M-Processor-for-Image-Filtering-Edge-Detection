@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/nachekketh/contracts -I /home/user/g18/nachekketh/rtl -s tb_uart_loopback -o /home/user/g18/nachekketh/build/tb_uart_loopback/tb_uart_loopback.vvp /home/user/g18/nachekketh/rtl/uart_tx.v /home/user/g18/nachekketh/rtl/uart_rx.v /home/user/g18/nachekketh/sim/tb_uart_loopback.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/nachekketh/build/tb_uart_loopback/tb_uart_loopback.vvp
+COVER loopback board_divider_bytes=300 fast_bytes=3000 frame_cycles=2170 bit_cycles=217
+PASS tb_uart_loopback: 3300 bytes in order, 217 clocks per bit at the board divider
+/home/user/g18/nachekketh/sim/tb_uart_loopback.v:158: $finish called at 45377640000 (1ps)
+[exit code 0]
+
