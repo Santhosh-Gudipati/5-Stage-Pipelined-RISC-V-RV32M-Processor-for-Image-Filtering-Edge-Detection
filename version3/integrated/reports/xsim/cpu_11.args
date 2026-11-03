@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_11_simulator.log
+-testplusarg
+PROG=fault_ebreak
+-testplusarg
+WAIT=3

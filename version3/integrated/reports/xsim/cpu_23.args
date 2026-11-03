@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_23_simulator.log
+-testplusarg
+PROG=fault_illegal_funct7
+-testplusarg
+WAIT=3

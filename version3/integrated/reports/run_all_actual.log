@@ -1,0 +1,7 @@
+PASS: hdl; all_tests_actual.log
+PASS: native; native_actual.log
+PASS: host; host_actual.log
+PASS: golden; golden_reproduction_actual.log
+PASS: source/clock audit (26 owned RTL files byte-identical; board parameters only; Verilog-2005; 100 MHz -> 25 MHz; UART 217 clocks/bit)
+NOT RUN: placement/routing/static timing analysis/physical FPGA observation
+Total tests: 65, Passed: 65, Failed: 0

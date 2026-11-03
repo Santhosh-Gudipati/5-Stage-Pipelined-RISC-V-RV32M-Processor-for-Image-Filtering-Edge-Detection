@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_4_simulator.log
+-testplusarg
+PROG=fault_bus_after_div
+-testplusarg
+WAIT=0

@@ -1,0 +1,5 @@
+Total tests: 952446, Passed: 952446, Failed: 0
+- sim/check.vh:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 137ms; walltime 2.441 s; speed 56.269 ms/s
+- Verilator: cpu 2.440 s on 1 threads; allocated 8 MB

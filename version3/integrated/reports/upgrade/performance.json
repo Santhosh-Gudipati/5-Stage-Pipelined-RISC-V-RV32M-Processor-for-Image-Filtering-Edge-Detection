@@ -1,0 +1,26 @@
+{
+  "baseline_64": {
+    "software": 357319,
+    "accelerator": 46632,
+    "path": 46695,
+    "mismatches": 0
+  },
+  "mul1_64": {
+    "software": 288127,
+    "accelerator": 46632,
+    "path": 46695,
+    "mismatches": 0
+  },
+  "mul1_256": {
+    "software": 4787195,
+    "accelerator": 776232,
+    "path": 776298,
+    "mismatches": 0
+  },
+  "measurements": "Real firmware on CPU RTL; system-clock counts; not physical FPGA measurements",
+  "physical_timing": "Not run: Vivado unavailable",
+  "tool_versions": {
+    "verilator_wheel": "5.48.0 (bundled executable reports 5.49 development)",
+    "ziglang": "0.13.0"
+  }
+}

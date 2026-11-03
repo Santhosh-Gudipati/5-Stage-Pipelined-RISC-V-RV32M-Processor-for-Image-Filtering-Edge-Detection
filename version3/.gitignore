@@ -1,0 +1,25 @@
+# Temporary Vivado and simulation caches
+xelab.log
+xelab.pb
+xvlog.log
+xvlog.pb
+*.jou
+*.wdb
+xsim.dir/
+.Xil/
+build/
+*.backup.*
+*.tmp
+
+# User personal media
+u_me_abhi.jpeg
+input.jpg
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

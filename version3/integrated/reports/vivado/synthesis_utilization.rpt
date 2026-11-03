@@ -1,0 +1,47 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue Nov  3 21:13:18 2026
+| Host         : Santhosh running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file {C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_OneCycleMUL/RV32IM_Image_System_Integrated/integrated/reports/vivado/synthesis_utilization.rpt}
+| Design       : top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Synthesized
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+|        Instance        |      Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+| top                    |            (top) |       3125 |       3077 |      48 |    0 | 1922 |     64 |      0 |          4 |
+|   (top)                |            (top) |          0 |          0 |       0 |    0 |   66 |      0 |      0 |          0 |
+|   board                |     nexys_a7_top |       3125 |       3077 |      48 |    0 | 1856 |     64 |      0 |          4 |
+|     soc                |          g18_soc |       3122 |       3074 |      48 |    0 | 1829 |     64 |      0 |          4 |
+|       fabric           |       g18_fabric |        942 |        942 |       0 |    0 | 1151 |     56 |      0 |          0 |
+|         controller     | frame_controller |        191 |        191 |       0 |    0 |   28 |      0 |      0 |          0 |
+|           (controller) | frame_controller |        167 |        167 |       0 |    0 |   28 |      0 |      0 |          0 |
+|         counters       |    perf_counters |          3 |          3 |       0 |    0 |  128 |      0 |      0 |          0 |
+|         datapath       |  filter_datapath |        102 |        102 |       0 |    0 |   74 |      0 |      0 |          0 |
+|           mac_x        |       filter_mac |         53 |         53 |       0 |    0 |   32 |      0 |      0 |          0 |
+|         input_image    |     image_buffer |        108 |        108 |       0 |    0 |    2 |     16 |      0 |          0 |
+|         interconnect   | soc_interconnect |        138 |        138 |       0 |    0 |    4 |      0 |      0 |          0 |
+|         registers      |       accel_regs |        156 |        156 |       0 |    0 |  161 |      0 |      0 |          0 |
+|         scratch        |     scratch_regs |        128 |        128 |       0 |    0 |  544 |      0 |      0 |          0 |
+|         uart           |      uart_periph |        122 |        122 |       0 |    0 |  210 |      0 |      0 |          0 |
+|           rx_fifo      |        uart_fifo |         74 |         74 |       0 |    0 |  142 |      0 |      0 |          0 |
+|       cpu              |      rv32im_core |       2147 |       2099 |      48 |    0 |  677 |      0 |      0 |          4 |
+|         (cpu)          |      rv32im_core |       1358 |       1358 |       0 |    0 |  537 |      0 |      0 |          0 |
+|         muldiv         |       cpu_muldiv |        723 |        723 |       0 |    0 |  140 |      0 |      0 |          4 |
+|         regfile        |      cpu_regfile |         66 |         18 |      48 |    0 |    0 |      0 |      0 |          0 |
++------------------------+------------------+------------+------------+---------+------+------+--------+--------+------------+
+
+

@@ -1,0 +1,25 @@
+--- original/rtl/Nachekketh/board/nexys_a7_top.v
++++ integrated/rtl/Nachekketh/board/nexys_a7_top.v
+@@ -19,7 +19,11 @@
+ `timescale 1ns / 1ps
+ 
+ module nexys_a7_top #(
+-    parameter HEARTBEAT_BIT = 23
++    // [INTEGRATION CHANGE] Forward memory initialization parameters | allow portable compiled firmware paths | original: parameter HEARTBEAT_BIT = 23
++    parameter HEARTBEAT_BIT = 23,
++    parameter IMEM_FILE = "firmware/imem.mem",
++    parameter DMEM_FILE = "firmware/dmem.mem",
++    parameter IMAGE_FILE = "firmware/stored_image.mem"
+ ) (
+     input  wire        CLK100MHZ,
+     input  wire        CPU_RESETN,
+@@ -79,7 +83,8 @@
+     // ---- SoC (provided at integration) ---------------------------------------------
+     wire [13:0] soc_led;
+ 
+-    g18_soc soc (
++    // [INTEGRATION CHANGE] Pass initialization paths to real SoC | use compiled C and stored image in all Vivado runs | original: g18_soc soc (
++    g18_soc #(.IMEM_FILE(IMEM_FILE), .DMEM_FILE(DMEM_FILE), .IMAGE_FILE(IMAGE_FILE)) soc (
+         .clk     (clk),
+         .rst_n   (rst_n),
+         .uart_rx (UART_TXD_IN),
