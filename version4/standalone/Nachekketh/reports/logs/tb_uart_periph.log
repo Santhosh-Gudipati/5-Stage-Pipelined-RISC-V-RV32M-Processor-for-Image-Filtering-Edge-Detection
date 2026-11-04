@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/nachekketh/contracts -I /home/user/g18/nachekketh/rtl -s tb_uart_periph -o /home/user/g18/nachekketh/build/tb_uart_periph/tb_uart_periph.vvp /home/user/g18/nachekketh/rtl/uart_tx.v /home/user/g18/nachekketh/rtl/uart_rx.v /home/user/g18/nachekketh/rtl/uart_fifo.v /home/user/g18/nachekketh/rtl/uart_periph.v /home/user/g18/nachekketh/sim/tb_uart_periph.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/nachekketh/build/tb_uart_periph/tb_uart_periph.vvp
+COVER uart_periph tx_bytes=20 rx_bytes=24 fifo_full=1 overflow=1 framing_error=1 flush=1 empty_read_wait=2717 tx_wait_max=2169
+PASS tb_uart_periph: registers, FIFO boundary, waits, errors and recovery correct at 217 clocks/bit
+/home/user/g18/nachekketh/sim/tb_uart_periph.v:265: $finish called at 4413366111 (1ps)
+[exit code 0]
+
