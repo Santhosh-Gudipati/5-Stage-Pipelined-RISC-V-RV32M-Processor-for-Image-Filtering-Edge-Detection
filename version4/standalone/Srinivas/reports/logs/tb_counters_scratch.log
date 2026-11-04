@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/srinivas/contracts -I /home/user/g18/srinivas/rtl -s tb_counters_scratch -o /home/user/g18/srinivas/build/tb_counters_scratch/tb_counters_scratch.vvp /home/user/g18/srinivas/rtl/perf_counters.v /home/user/g18/srinivas/rtl/scratch_regs.v /home/user/g18/srinivas/sim/tb_counters_scratch.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/srinivas/build/tb_counters_scratch/tb_counters_scratch.vvp
+COVER counters retire_pulses=2535 stall_cycles=1605 scratch_words=16
+PASS tb_counters_scratch: counters exact, writes ignored, scratch read/write and reset correct
+/home/user/g18/srinivas/sim/tb_counters_scratch.v:176: $finish called at 207520000 (1ps)
+[exit code 0]
+

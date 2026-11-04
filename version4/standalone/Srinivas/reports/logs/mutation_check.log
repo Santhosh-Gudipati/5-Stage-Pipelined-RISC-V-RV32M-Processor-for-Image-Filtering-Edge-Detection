@@ -1,0 +1,12 @@
+$ /usr/bin/python3 scripts/mutation_check.py
+  mutant 1: region end off by one byte                         -> detected
+  mutant 2: partial MMIO access allowed                        -> detected
+  mutant 3: read data routed from the wrong slave              -> detected
+  mutant 4: START accepted while busy                          -> detected
+  mutant 5: configuration not locked while busy                -> detected
+  mutant 6: coefficient range not checked                      -> detected
+  mutant 7: DONE not sticky                                    -> detected
+  mutant 8: STALL counts every cycle                           -> detected
+PASS mutation_check: all 8 injected bugs were detected
+[exit code 0]
+
