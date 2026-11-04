@@ -1,0 +1,10 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/gowtham/contracts -I /home/user/g18/gowtham/rtl -s tb_word_ram -o /home/user/g18/gowtham/build/tb_word_ram/tb_word_ram.vvp /home/user/g18/gowtham/rtl/word_ram.v /home/user/g18/gowtham/sim/tb_word_ram.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/gowtham/build/tb_word_ram/tb_word_ram.vvp
+WARNING: /home/user/g18/gowtham/rtl/word_ram.v:41: $readmemh(img_random.hex): Not enough words in the file for the requested range [0:8191].
+COVER word_ram accesses=29248 writes=10064
+PASS tb_word_ram: 29248 accesses match the shadow model
+/home/user/g18/gowtham/sim/tb_word_ram.v:107: $finish called at 1169960000 (1ps)
+[exit code 0]
+
