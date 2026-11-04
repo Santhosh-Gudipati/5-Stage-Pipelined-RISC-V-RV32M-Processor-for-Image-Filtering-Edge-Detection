@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/abhishek/contracts -I /home/user/g18/abhishek/rtl -s tb_filter_kernel_rom -o /home/user/g18/abhishek/build/tb_filter_kernel_rom/tb_filter_kernel_rom.vvp /home/user/g18/abhishek/rtl/filter_kernel_rom.v /home/user/g18/abhishek/sim/tb_filter_kernel_rom.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/abhishek/build/tb_filter_kernel_rom/tb_filter_kernel_rom.vvp
+COVER kernel_rom checks=477 (4 modes, 9 taps, 50 custom sets)
+PASS tb_filter_kernel_rom: 477 coefficients correct
+/home/user/g18/abhishek/sim/tb_filter_kernel_rom.v:102: $finish called at 477000 (1ps)
+[exit code 0]
+

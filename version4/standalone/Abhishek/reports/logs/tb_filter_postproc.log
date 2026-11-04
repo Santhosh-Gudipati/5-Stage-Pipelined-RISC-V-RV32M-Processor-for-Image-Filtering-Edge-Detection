@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/abhishek/contracts -I /home/user/g18/abhishek/rtl -s tb_filter_postproc -o /home/user/g18/abhishek/build/tb_filter_postproc/tb_filter_postproc.vvp /home/user/g18/abhishek/rtl/filter_postproc.v /home/user/g18/abhishek/sim/tb_filter_postproc.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/abhishek/build/tb_filter_postproc/tb_filter_postproc.vvp
+COVER postproc cases=14636 output_0=8143 output_255=6050 output_between=443
+PASS tb_filter_postproc: 14636 cases match the oracle
+/home/user/g18/abhishek/sim/tb_filter_postproc.v:75: $finish called at 14636000 (1ps)
+[exit code 0]
+
