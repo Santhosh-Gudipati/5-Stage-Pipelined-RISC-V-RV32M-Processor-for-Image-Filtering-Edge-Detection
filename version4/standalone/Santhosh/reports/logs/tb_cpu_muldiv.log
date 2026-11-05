@@ -1,0 +1,9 @@
+$ iverilog -g2012 -Wall -Wno-timescale -I /home/user/g18/santhosh/contracts -I /home/user/g18/santhosh/rtl -s tb_cpu_muldiv -o /home/user/g18/santhosh/build/tb_cpu_muldiv/tb_cpu_muldiv.vvp /home/user/g18/santhosh/rtl/cpu_muldiv.v /home/user/g18/santhosh/sim/tb_cpu_muldiv.v
+[exit code 0]
+
+$ vvp -n /home/user/g18/santhosh/build/tb_cpu_muldiv/tb_cpu_muldiv.vvp
+COVER muldiv vectors=4768 mul=596 mulh=596 mulhsu=596 mulhu=596 div=596 divu=596 rem=596 remu=596 kill=1 reset=1
+PASS tb_cpu_muldiv: 4768 vectors, exact latency, single-cycle done, kill and reset correct
+/home/user/g18/santhosh/sim/tb_cpu_muldiv.v:161: $finish called at 3810880000 (1ps)
+[exit code 0]
+

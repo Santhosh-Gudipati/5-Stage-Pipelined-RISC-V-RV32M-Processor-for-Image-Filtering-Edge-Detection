@@ -1,0 +1,17 @@
+$ /usr/bin/python3 scripts/mutation_check.py
+  mutant 1: forwarding priority WB before MEM                  -> detected
+  mutant 2: load-use check ignores rs2                         -> detected
+  mutant 3: operands not refreshed while EX holds              -> detected
+  mutant 4: instruction hold register not used                 -> detected
+  mutant 5: taken branch does not flush ID                     -> detected
+  mutant 6: MULHSU treats rs2 as signed                        -> detected
+  mutant 7: DIV overflow gives 0                               -> detected
+  mutant 8: halfword store writes 4 bytes                      -> detected
+  mutant 9: bus-error instruction still retires                -> detected
+  mutant 10: LBU sign-extends                                   -> detected
+  mutant 11: JALR does not clear bit 0                          -> detected
+  mutant 12: SRAI/SRLI funct7 not checked                       -> detected
+  mutant 13: divider skips its last step                        -> detected
+PASS mutation_check: all 13 injected bugs were detected
+[exit code 0]
+
