@@ -101,7 +101,7 @@ module filter_datapath #(
         end else begin
             valid <= {valid[4:0],window_valid};
             if (valid[4]) begin
-                res_pixel <= processed;
+                res_pixel <= border[4] ? centre[4] : processed;
                 res_sum_x <= sx; res_sum_y <= sy;
             end
         end
