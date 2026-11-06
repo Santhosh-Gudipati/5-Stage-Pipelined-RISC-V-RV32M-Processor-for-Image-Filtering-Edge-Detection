@@ -1,0 +1,6 @@
+COVER async driver checks=94 failures=0: prompt start/poll, ownership, wrap, timeout recovery, errors, repeated runs, blocking API
+COVER software_filter cases=15 (Gaussian, sharpen, Sobel, custom)
+COVER driver runs=16 timeout=1 busy=1 config_error=1 injected_mismatches=5
+COVER protocol commands=P,T,U,F,R(custom),R(gauss),ERR1(1),ERR1(1),ERR1(2) bytes_out=262272
+COVER native checks=191
+PASS native_tests: 191 checks (workloads, driver, protocol, start-up) on the native mock

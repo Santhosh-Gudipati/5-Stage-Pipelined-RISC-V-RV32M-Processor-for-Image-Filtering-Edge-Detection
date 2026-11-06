@@ -1,0 +1,5 @@
+snapshot_neighbors
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/neighbors_0_simulator.log

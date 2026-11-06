@@ -1,0 +1,5 @@
+snapshot_filter
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/filter_0_simulator.log

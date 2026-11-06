@@ -1,0 +1,285 @@
+--- a/integrated/rtl/Abhishek/filter_datapath.v
++++ b/integrated/rtl/Abhishek/filter_datapath.v
+@@ -1,4 +1,7 @@
+ // Six-stage parallel 3x3 arithmetic, Verilog-2005, initiation interval 1.
++// Synthesis-compatibility revision: a single clocked writer owns the product
++// arrays; resettable valid/results and unreset arithmetic/tag registers have
++// separate processes. Math, output ports and six-stage timing are preserved.
+ // Stages: 9 signed products -> 5 partials -> 3 partials -> 2 partials ->
+ // final sums -> unchanged postprocessing/border copy. Both Sobel gradients
+ // run in parallel. Unsigned 8-bit pixels are explicitly zero-extended before
+@@ -59,20 +62,28 @@
+     reg signed [18:0] b_x [0:2], b_y [0:2];
+     reg signed [19:0] c_x [0:1], c_y [0:1];
+     reg signed [20:0] sum_x, sum_y;
++    wire [71:0] coeff_x_bus, coeff_y_bus;
+     genvar tap;
+     generate for (tap=0; tap<9; tap=tap+1) begin : products
+-        wire signed [7:0] coeff_x, coeff_y;
+-        wire [7:0] pixel = window_pixels[tap*8 +: 8];
+         filter_kernel_rom kernel (.cfg_mode(cfg_mode),.cfg_coeff(cfg_coeff),
+-            .tap_index(tap[3:0]),.coeff_x(coeff_x),.coeff_y(coeff_y));
+-        always @(posedge clk) begin
+-            if (window_valid) begin
+-                product_x[tap] <= (cfg_mode == 2'd3) ?
+-                    ($signed({1'b0,pixel}) * coeff_x) : fixed_product(pixel,coeff_x);
+-                product_y[tap] <= fixed_product(pixel,coeff_y);
++            .tap_index(tap[3:0]),.coeff_x(coeff_x_bus[tap*8 +: 8]),
++            .coeff_y(coeff_y_bus[tap*8 +: 8]));
++    end endgenerate
++    integer product_index;
++    always @(posedge clk) begin
++        if (window_valid) begin
++            for (product_index=0; product_index<9; product_index=product_index+1) begin
++                product_x[product_index] <= (cfg_mode == 2'd3) ?
++                    ($signed({1'b0,window_pixels[product_index*8 +: 8]}) *
++                     $signed(coeff_x_bus[product_index*8 +: 8])) :
++                    fixed_product(window_pixels[product_index*8 +: 8],
++                                  $signed(coeff_x_bus[product_index*8 +: 8]));
++                product_y[product_index] <=
++                    fixed_product(window_pixels[product_index*8 +: 8],
++                                  $signed(coeff_y_bus[product_index*8 +: 8]));
+             end
+         end
+-    end endgenerate
++    end
+     wire [7:0] processed;
+     wire signed [31:0] sx = {{11{sum_x[20]}},sum_x};
+     wire signed [31:0] sy = {{11{sum_y[20]}},sum_y};
+@@ -80,7 +91,8 @@
+         .cfg_threshold(threshold[4]),.sum_x(sx),.sum_y(sy),.pixel_out(processed));
+     assign res_valid = valid[5];
+     assign res_addr = address[5];
+-    integer i;
++    // Valid/result control has an explicit asynchronous reset. No arithmetic
++    // or tag array is assigned here, avoiding a partially reset array process.
+     always @(posedge clk or negedge rst_n) begin
+         if (!rst_n) begin
+             valid <= 0; res_pixel <= 0; res_sum_x <= 0; res_sum_y <= 0;
+@@ -88,6 +100,19 @@
+             valid <= 0;
+         end else begin
+             valid <= {valid[4:0],window_valid};
++            if (valid[4]) begin
++                res_pixel <= border[4] ? centre[4] : processed;
++                res_sum_x <= sx; res_sum_y <= sy;
++            end
++        end
++    end
++
++    // Unreset pipeline storage: invalid contents cannot reach a valid result.
++    // These clock enables preserve the previous hold behavior during reset or
++    // frame_start, without putting array updates in an asynchronous process.
++    integer i;
++    always @(posedge clk) begin
++        if (rst_n && !frame_start) begin
+             if (window_valid) begin
+                 address[0] <= window_addr; centre[0] <= window_center;
+                 border[0] <= window_border; mode[0] <= cfg_mode;
+@@ -125,10 +150,6 @@
+                 sum_x <= $signed({c_x[0][19],c_x[0]}) + $signed({c_x[1][19],c_x[1]});
+                 sum_y <= $signed({c_y[0][19],c_y[0]}) + $signed({c_y[1][19],c_y[1]});
+             end
+-            if (valid[4]) begin
+-                res_pixel <= border[4] ? centre[4] : processed;
+-                res_sum_x <= sx; res_sum_y <= sy;
+-            end
+         end
+     end
+ endmodule
+--- a/integrated/rtl/Gowtham/stream_window.v
++++ b/integrated/rtl/Gowtham/stream_window.v
+@@ -35,16 +35,22 @@
+     reg valid_q;
+     reg [7:0] pixel_q;
+     wire accept = pixel_valid && (token < PIXELS+WIDTH+1);
++    // One synchronous process per memory, with explicit read/write enables.
++    // This retains read-first behavior and the existing one-edge RAM latency.
++    // The RAM arrays/output registers have no asynchronous reset.
++    wire row_read_en = rst_n && !frame_start && accept;
++    wire row2_write_en = rst_n && !frame_start && valid_q;
+     always @(posedge clk) begin
+-        if (rst_n && !frame_start) begin
+-            if (accept) begin
+-                row1_q <= row1[token[COORD_BITS-1:0]];
+-                row2_q <= row2[token[COORD_BITS-1:0]];
+-                row1[token[COORD_BITS-1:0]] <= pixel_data;
+-            end
+-            if (valid_q)
+-                row2[token_q[COORD_BITS-1:0]] <= row1_q;
++        if (row_read_en) begin
++            row1_q <= row1[token[COORD_BITS-1:0]];
++            row1[token[COORD_BITS-1:0]] <= pixel_data;
+         end
++    end
++    always @(posedge clk) begin
++        if (row2_write_en)
++            row2[token_q[COORD_BITS-1:0]] <= row1_q;
++        if (row_read_en)
++            row2_q <= row2[token[COORD_BITS-1:0]];
+     end
+     wire [7:0] top_byte = (token_q >= 2*WIDTH) ? row2_q : 8'd0;
+     wire [7:0] mid_byte = (token_q >= WIDTH) ? row1_q : 8'd0;
+--- a/integrated/scripts/build_fpga.tcl
++++ b/integrated/scripts/build_fpga.tcl
+@@ -1,11 +1,54 @@
+-# [INTEGRATION CHANGE] New integration build/verification tooling | reproduce this combined project | original: no corresponding integrated script
+-# Run only after regression success. This script checks actual routed timing.
+-# Source by a simple relative filename after changing to the project root.
+-# Vivado's source wrapper can parse an absolute pathname containing spaces as
+-# multiple positional options. Tcl's cd accepts the complete pathname here.
++# Synthesis-compatibility build for the streaming design.
++# A tool access-violation has multiple possible causes; these conservative
++# settings are a workaround, not a diagnosis. Keep timing/DRC gates enabled.
++# Run after copying the patch and resetting synth_1/impl_1 (see patch README).
+ set root [file normalize [file join [file dirname [info script]] ..]]
+ cd $root
+ source ./scripts/project.tcl
++# Limit the GUI session; stage_memory.tcl applies the same limit to synthesis.
++set_param general.maxThreads 1
++# Retain module boundaries instead of rebuilding a flattened hierarchy.
++# This may change optimization/resource/timing results; recheck routed reports.
++set_property STEPS.SYNTH_DESIGN.ARGS.FLATTEN_HIERARCHY none [get_runs synth_1]
++
++namespace eval g18_build {
++    variable root
++    proc save_failure_logs {run reason} {
++        variable root
++        set run_dir [get_property DIRECTORY [get_runs $run]]
++        set stamp [clock format [clock seconds] -format %Y%m%d_%H%M%S]
++        set destination [file join $root reports vivado ${run}_failure_${stamp}_[pid]]
++        file mkdir $destination
++        set fp [open [file join $destination failure.txt] w]
++        puts $fp "Vivado: [version -short]"
++        puts $fp "Run: $run"
++        puts $fp "Run directory: $run_dir"
++        puts $fp "Failure: $reason"
++        close $fp
++        foreach path [glob -nocomplain -directory $run_dir runme.log hs_err_pid*.log] {
++            file copy -force $path [file join $destination [file tail $path]]
++        }
++        puts "RUN FAILED: $reason"
++        puts "Diagnostic logs saved to: $destination"
++        puts "This is a tool/run failure; implementation will not continue."
++    }
++    proc wait_checked {run} {
++        if {[catch {wait_on_run $run} reason options]} {
++            if {[catch {save_failure_logs $run $reason} copy_error]} {
++                puts "Could not copy diagnostic logs: $copy_error"
++            }
++            return -options $options $reason
++        }
++        if {![string match "*Complete*" [get_property STATUS [get_runs $run]]]} {
++            set reason "Run $run did not complete successfully"
++            if {[catch {save_failure_logs $run $reason} copy_error]} {
++                puts "Could not copy diagnostic logs: $copy_error"
++            }
++            error $reason
++        }
++    }
++}
++set g18_build::root $root
+ file mkdir [file join $root reports vivado]
+ # Stage relative readmemh paths in the actual synthesis working directory.
+ # Vivado does not reliably permit overrides of string parameters via -generic.
+@@ -15,16 +58,14 @@
+     if {![file exists [file join $root firmware $name]]} {error "Missing firmware/$name"}
+     file copy -force [file join $root firmware $name] [file join $synth_dir firmware $name]
+ }
+-launch_runs synth_1 -jobs 2
+-wait_on_run synth_1
+-if {![string match "*Complete*" [get_property STATUS [get_runs synth_1]]]} {error "Synthesis failed"}
++launch_runs synth_1 -jobs 1
++g18_build::wait_checked synth_1
+ open_run synth_1
+ report_utilization -hierarchical -file [file join $root reports vivado synthesis_utilization.rpt]
+ report_clock_interaction -file [file join $root reports vivado clock_interaction.rpt]
+ close_design
+-launch_runs impl_1 -to_step route_design -jobs 2
+-wait_on_run impl_1
+-if {![string match "*Complete*" [get_property STATUS [get_runs impl_1]]]} {error "Implementation failed"}
++launch_runs impl_1 -to_step route_design -jobs 1
++g18_build::wait_checked impl_1
+ open_run impl_1
+ report_timing_summary -report_unconstrained -file [file join $root reports vivado routed_timing.rpt]
+ report_utilization -hierarchical -file [file join $root reports vivado routed_utilization.rpt]
+@@ -53,8 +94,8 @@
+ set errors [get_drc_violations -quiet -filter {SEVERITY == Error}]
+ if {[llength $errors] > 0} {error "DRC errors; inspect reports/vivado/drc.rpt"}
+ close_design
+-launch_runs impl_1 -to_step write_bitstream -jobs 2
+-wait_on_run impl_1
++launch_runs impl_1 -to_step write_bitstream -jobs 1
++g18_build::wait_checked impl_1
+ set bit_file [file join [get_property DIRECTORY [get_runs impl_1]] top.bit]
+ if {![file exists $bit_file]} {error "Bitstream was not generated"}
+ puts "BITSTREAM READY: $bit_file"
+--- a/integrated/scripts/stage_memory.tcl
++++ b/integrated/scripts/stage_memory.tcl
+@@ -1,5 +1,8 @@
+ # [INTEGRATION CHANGE] New integration build/verification tooling | reproduce this combined project | original: no corresponding integrated script
+ # Synthesis pre-hook: executed in the actual synth process working directory.
++# Runs inside the spawned synthesis process: a GUI-session setting alone
++# need not apply to that process. This documented setting limits RTL threads.
++set_param general.maxThreads 1
+ set init_root [file normalize [file join [file dirname [info script]] ..]]
+ file mkdir firmware
+ foreach name {imem.mem dmem.mem stored_image.mem} {
+--- a/integrated/scripts/test_vivado_paths.py
++++ b/integrated/scripts/test_vivado_paths.py
+@@ -22,7 +22,11 @@
+     variable properties [dict create]
+     variable additions 0
+     variable launches {}
+-}
++    variable parameters [dict create]
++    variable fail_wait 0
++}
++proc set_param {name value} {dict set ::mock::parameters $name $value}
++proc version {args} {return "MOCK VIVADO, NOT AN INSTALLED TOOL"}
+ proc get_projects {args} {return $::mock::current}
+ proc current_project {} {return $::mock::current}
+ proc get_filesets {name} {return $name}
+@@ -90,7 +94,7 @@
+         puts $f "MOCK TEST DATA, NOT A BITSTREAM";close $f
+     }
+ }
+-proc wait_on_run {args} {}
++proc wait_on_run {args} {if {$::mock::fail_wait} {error "MOCK synthesis process crash"}}
+ proc open_run {args} {}
+ proc close_design {} {}
+ proc get_timing_paths {args} {return timing_path}
+@@ -196,6 +200,8 @@
+         self.source("build_fpga.tcl")
+         launches = self.tcl.splitlist(self.tcl.getvar("mock::launches"))
+         self.assertEqual(launches, ("synth_1", "impl_1", "impl_1"))
++        self.assertEqual(self.tcl.eval("dict get $::mock::parameters general.maxThreads"), "1")
++        self.assertEqual(self.tcl.eval("lindex [dict get $::mock::properties STEPS.SYNTH_DESIGN.ARGS.FLATTEN_HIERARCHY] 0"), "none")
+         for name, data in self.initializers.items():
+             staged = self.root / "build/vivado/RV32IM_Image_System.runs/synth_1/firmware" / name
+             self.assertEqual(staged.read_bytes(), data)
+@@ -206,8 +212,24 @@
+         run.mkdir(parents=True)
+         self.tcl.call("cd", str(run))
+         self.source("stage_memory.tcl")
++        self.assertEqual(self.tcl.eval("dict get $::mock::parameters general.maxThreads"), "1")
+         for name, data in self.initializers.items():
+             self.assertEqual((run / "firmware" / name).read_bytes(), data)
++
++    def test_synthesis_crash_preserves_logs_and_stops_build(self):
++        self.source()
++        run = self.root / "build/vivado/RV32IM_Image_System.runs/synth_1"
++        (run / "runme.log").write_text("MOCK run transcript")
++        (run / "hs_err_pid11648.log").write_text("MOCK exception trace")
++        self.tcl.setvar("mock::fail_wait", 1)
++        with self.assertRaisesRegex(tkinter.TclError, "MOCK synthesis process crash"):
++            self.source("build_fpga.tcl")
++        reports = list((self.root / "reports/vivado").glob("synth_1_failure_*"))
++        self.assertEqual(len(reports), 1)
++        self.assertEqual((reports[0]/"runme.log").read_text(), "MOCK run transcript")
++        self.assertEqual((reports[0]/"hs_err_pid11648.log").read_text(), "MOCK exception trace")
++        self.assertIn("MOCK synthesis process crash", (reports[0]/"failure.txt").read_text())
++        self.assertEqual(self.tcl.splitlist(self.tcl.getvar("mock::launches")), ("synth_1",))
+ 
+ 
+ if __name__ == "__main__":

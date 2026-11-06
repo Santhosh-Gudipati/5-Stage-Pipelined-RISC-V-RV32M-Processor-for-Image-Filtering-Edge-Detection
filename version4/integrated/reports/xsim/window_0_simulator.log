@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Nov  5 19:08:41 2026
+# Process ID         : 35924
+# Current directory  : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated
+# Command line       : xsim.exe -log reports/xsim/window_0_simulator.log -mode tcl -source {xsim.dir/snapshot_window/xsim_script.tcl}
+# Log file           : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/reports/xsim/window_0_simulator.log
+# Journal file       : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated\xsim.jou
+# Running On         : Santhosh
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16780 MB
+# Swap memory        : 5358 MB
+# Total Virtual      : 22139 MB
+# Available Virtual  : 2476 MB
+#-----------------------------------------------------------
+source xsim.dir/snapshot_window/xsim_script.tcl
+# xsim {snapshot_window} -autoloadwcfg -tclbatch {scripts/xsim_run.tcl}
+Time resolution is 1 ps
+source scripts/xsim_run.tcl
+## run all
+Total tests: 3105, Passed: 3105, Failed: 0
+$finish called at time : 37840 ns : File "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/sim/check.vh" Line 24
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Nov  5 19:08:43 2026...

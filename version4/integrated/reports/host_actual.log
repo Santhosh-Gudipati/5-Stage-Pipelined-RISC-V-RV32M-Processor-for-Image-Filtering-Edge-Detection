@@ -1,0 +1,28 @@
+test_bad_coefficients_rejected (test_host.CommandLine.test_bad_coefficients_rejected) ... ok
+test_simulated_run_writes_results (test_host.CommandLine.test_simulated_run_writes_results) ... ok
+test_coefficient_errors (test_host.Encoding.test_coefficient_errors) ... ok
+test_run_packet_little_endian (test_host.Encoding.test_run_packet_little_endian) ... ok
+test_signed_coefficients (test_host.Encoding.test_signed_coefficients) ... ok
+test_device_error_bad_config (test_host.Failures.test_device_error_bad_config) ... ok
+test_device_error_unknown_command (test_host.Failures.test_device_error_unknown_command) ... ok
+test_no_answer_at_all (test_host.Failures.test_no_answer_at_all) ... ok
+test_truncated_in_payload (test_host.Failures.test_truncated_in_payload) ... ok
+test_upload_wrong_size (test_host.Failures.test_upload_wrong_size) ... ok
+test_wrong_tag (test_host.Failures.test_wrong_tag) ... ok
+test_load_raw_and_pgm (test_host.Images.test_load_raw_and_pgm) ... ok
+test_montage_size (test_host.Images.test_montage_size) ... ok
+test_pgm_round_trip_binary_and_text (test_host.Images.test_pgm_round_trip_binary_and_text) ... ok
+test_png_colour_to_gray (test_host.Images.test_png_colour_to_gray) ... ok
+test_resize_area_average (test_host.Images.test_resize_area_average) ... ok
+test_save_image_writes_pgm (test_host.Images.test_save_image_writes_pgm) ... ok
+test_byte_order_of_upload (test_host.Session.test_byte_order_of_upload) ... ok
+test_fragmented_responses (test_host.Session.test_fragmented_responses) ... ok
+test_mismatch_detection (test_host.Session.test_mismatch_detection) ... ok
+test_normal_session_with_boot_banner (test_host.Session.test_normal_session_with_boot_banner) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.610s
+
+OK
+COVER host_tests run=21 skipped=0
+PASS host_tests: 21 tests passed, 0 skipped

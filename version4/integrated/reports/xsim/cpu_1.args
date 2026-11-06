@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_1_simulator.log
+-testplusarg
+PROG=arith
+-testplusarg
+WAIT=3

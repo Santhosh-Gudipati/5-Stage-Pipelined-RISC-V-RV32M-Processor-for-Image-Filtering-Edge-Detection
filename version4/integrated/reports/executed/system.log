@@ -1,0 +1,13 @@
+DRIVER mode=0 status_reads=2123 launch_to_cycles_read=65831
+DRIVER mode=1 status_reads=2123 launch_to_cycles_read=65831
+DRIVER mode=2 status_reads=2123 launch_to_cycles_read=65831
+MEASURE: boot completed after 16087583 system clocks at 25 MHz
+DRIVER mode=3 status_reads=2123 launch_to_cycles_read=65831
+MEASURE: custom software=4787195 cycles, accelerator=65802 cycles, accelerator path=65883 cycles, mismatches=0
+BLOCKING hardware=65802 path=65883 check=4246 polls=2123 wait=65836
+TRANSFER upload_roundtrip=142289507 run_roundtrip=291260591 upload_through_final_download=433580488 cycles_at_25MHz
+Total tests: 852240, Passed: 852240, Failed: 0
+- sim/check.vh:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 18s; walltime 250.905 s; speed 71.721 ms/s
+- Verilator: cpu 250.855 s on 1 threads; allocated 8 MB

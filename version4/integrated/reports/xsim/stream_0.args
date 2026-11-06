@@ -1,0 +1,5 @@
+snapshot_stream
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/stream_0_simulator.log

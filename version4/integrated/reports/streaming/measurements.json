@@ -1,0 +1,43 @@
+{
+  "clock_hz": 25000000,
+  "baseline": {
+    "software_cycles": 4787195,
+    "accelerator_cycles": 776232,
+    "path_cycles": 776298,
+    "mismatches": 0,
+    "upload_roundtrip_cycles": 142289507,
+    "run_roundtrip_cycles": 291970917,
+    "end_to_end_cycles": 434290814
+  },
+  "streaming": {
+    "software_cycles": 4787195,
+    "accelerator_cycles": 65802,
+    "path_cycles": 65883,
+    "mismatches": 0,
+    "upload_roundtrip_cycles": 142289507,
+    "run_roundtrip_cycles": 291260591,
+    "end_to_end_cycles": 433580488
+  },
+  "blocking": {
+    "hardware": 65802,
+    "path": 65883,
+    "check": 4246,
+    "polls": 2123,
+    "wait": 65836
+  },
+  "async_example": {
+    "work_batches": 150,
+    "busy_work_writes": 149,
+    "retired_busy": 44616,
+    "hardware": 65802,
+    "path": 66168,
+    "check": 300,
+    "polls": 150
+  },
+  "accelerator_speedup": 11.796480350141334,
+  "accelerator_cycle_reduction_percent": 91.52289521689391,
+  "end_to_end_reduction_percent": 0.16355998724854048,
+  "output_interval_clocks": 1,
+  "first_output_edge": 267,
+  "full_stream_frames_checked": 71
+}

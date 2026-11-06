@@ -1,0 +1,5 @@
+snapshot_window
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/window_0_simulator.log

@@ -1,0 +1,41 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe tb_async -L unisims_ver -debug typical -s snapshot_async 
+Multi-threading is on. Using 18 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.cpu_decoder
+Compiling module work.cpu_regfile
+Compiling module work.cpu_hazard_unit
+Compiling module work.cpu_alu
+Compiling module work.cpu_branch_unit
+Compiling module work.cpu_load_store
+Compiling module work.cpu_muldiv
+Compiling module work.rv32im_core
+Compiling module work.word_ram(WORDS=8192,INIT_FILE="f...
+Compiling module work.soc_interconnect
+Compiling module work.word_ram(WORDS=8192,INIT_FILE="f...
+Compiling module work.image_buffer(ADDR_BITS=16,INIT_F...
+Compiling module work.image_buffer(ADDR_BITS=16)
+Compiling module work.word_ram(WORDS=16384)
+Compiling module work.accel_regs
+Compiling module work.frame_controller(COORD_BITS=8)
+Compiling module work.stream_window_default
+Compiling module work.filter_kernel_rom
+Compiling module work.filter_postproc
+Compiling module work.filter_datapath_default
+Compiling module work.uart_tx_default
+Compiling module work.uart_rx_default
+Compiling module work.uart_fifo_default
+Compiling module work.uart_periph
+Compiling module work.perf_counters
+Compiling module work.scratch_regs
+Compiling module work.g18_fabric(DMEM_FILE="firmware/e...
+Compiling module work.g18_soc(IMEM_FILE="firmware/exam...
+Compiling module work.tb_async
+Built simulation snapshot snapshot_async

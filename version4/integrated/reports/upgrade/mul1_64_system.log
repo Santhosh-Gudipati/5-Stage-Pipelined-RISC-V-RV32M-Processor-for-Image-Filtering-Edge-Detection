@@ -1,0 +1,3 @@
+MEASURE: boot completed after 1111916 system clocks at 25 MHz
+MEASURE: custom software=288127 cycles, accelerator=46632 cycles, accelerator path=46695 cycles, mismatches=0
+Total tests: 53517, Passed: 53517, Failed: 0

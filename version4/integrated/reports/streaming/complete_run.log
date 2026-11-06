@@ -1,0 +1,11 @@
+PASS: hdl; all_tests_actual.log
+PASS: native; native_actual.log
+PASS: host; host_actual.log
+PASS: golden; golden_reproduction_actual.log
+PASS: tcl_paths; tcl_paths_actual.log
+PASS: documentation; documentation_actual.log
+PASS: source/clock audit (18 owned RTL files byte-identical; only explicitly listed upgrades; Verilog-2005; 100 MHz -> 25 MHz; UART 217 clocks/bit)
+NOT RUN: placement/routing/static timing analysis/physical FPGA observation
+PASS contract: G18-IF v1.1 files match SHA256SUMS
+PASS: upgrade consistency (48 protected source files, unchanged CPU/MUL/DIV, synchronized contracts, both ELFs and memory images)
+Total tests: 70, Passed: 70, Failed: 0

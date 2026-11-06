@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_50_simulator.log
+-testplusarg
+PROG=muldiv
+-testplusarg
+WAIT=0

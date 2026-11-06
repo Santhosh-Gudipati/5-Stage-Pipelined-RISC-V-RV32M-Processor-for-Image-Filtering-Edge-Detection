@@ -1,0 +1,32 @@
+{
+  "summary": "70/70 batches/configurations passed, zero failures",
+  "hdl_configurations": 65,
+  "hdl_checks": 32279007,
+  "cpu_architectural_configurations": 54,
+  "native_retained_checks": 191,
+  "native_async_checks": 94,
+  "host_tests": 21,
+  "host_skipped": 0,
+  "golden_reproduction_records": 1585666,
+  "tcl_path_tests": 9,
+  "stream_full_frames": 71,
+  "production_firmware_text_bytes": 4928,
+  "async_example_text_bytes": 1948,
+  "baseline_zip_sha256": "73ef9f353f76137746cfc4ed32278d7fd8852650f514db04148d93cc405eee79",
+  "commands": [
+    "python3 scripts/build_firmware.py --zig",
+    "python3 scripts/build_firmware.py --zig --example async",
+    "python3 scripts/run_all.py"
+  ],
+  "not_run": [
+    "Vivado",
+    "XSim",
+    "RISC-V GCC firmware build",
+    "synthesis",
+    "place/route",
+    "static timing closure",
+    "target utilization",
+    "bitstream generation/programming",
+    "physical board tests"
+  ]
+}

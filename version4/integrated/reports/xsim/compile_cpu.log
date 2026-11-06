@@ -1,0 +1,62 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Abhishek/filter_datapath.v" into library work
+INFO: [VRFC 10-311] analyzing module filter_datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Abhishek/filter_kernel_rom.v" into library work
+INFO: [VRFC 10-311] analyzing module filter_kernel_rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Abhishek/filter_mac.v" into library work
+INFO: [VRFC 10-311] analyzing module filter_mac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Abhishek/filter_postproc.v" into library work
+INFO: [VRFC 10-311] analyzing module filter_postproc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Gowtham/frame_controller.v" into library work
+INFO: [VRFC 10-311] analyzing module frame_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Gowtham/stream_window.v" into library work
+INFO: [VRFC 10-311] analyzing module stream_window
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Gowtham/image_buffer.v" into library work
+INFO: [VRFC 10-311] analyzing module image_buffer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Gowtham/neighbor_addr.v" into library work
+INFO: [VRFC 10-311] analyzing module neighbor_addr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Gowtham/word_ram.v" into library work
+INFO: [VRFC 10-311] analyzing module word_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/board/nexys_a7_top.v" into library work
+INFO: [VRFC 10-311] analyzing module nexys_a7_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/board/reset_sync.v" into library work
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/uart_fifo.v" into library work
+INFO: [VRFC 10-311] analyzing module uart_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/uart_periph.v" into library work
+INFO: [VRFC 10-311] analyzing module uart_periph
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/uart_rx.v" into library work
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Nachekketh/uart_tx.v" into library work
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_alu.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_branch_unit.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_branch_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_decoder.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_hazard_unit.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_hazard_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_load_store.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_load_store
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_muldiv.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_muldiv
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/cpu_regfile.v" into library work
+INFO: [VRFC 10-311] analyzing module cpu_regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Santhosh/rv32im_core.v" into library work
+INFO: [VRFC 10-311] analyzing module rv32im_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Srinivas/accel_regs.v" into library work
+INFO: [VRFC 10-311] analyzing module accel_regs
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Srinivas/perf_counters.v" into library work
+INFO: [VRFC 10-311] analyzing module perf_counters
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Srinivas/scratch_regs.v" into library work
+INFO: [VRFC 10-311] analyzing module scratch_regs
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/Srinivas/soc_interconnect.v" into library work
+INFO: [VRFC 10-311] analyzing module soc_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/g18_fabric.v" into library work
+INFO: [VRFC 10-311] analyzing module g18_fabric
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/g18_soc.v" into library work
+INFO: [VRFC 10-311] analyzing module g18_soc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/rtl/top.v" into library work
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/sim/tb_cpu.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_cpu

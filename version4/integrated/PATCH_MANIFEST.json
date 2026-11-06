@@ -1,0 +1,26 @@
+{
+  "base_archive": "RV32IM_Image_System_256x256_Streaming.zip",
+  "base_archive_sha256": "dd23a6cf39fd2dd224e336b87241ffe556d5f8df040d930942a5937c2cf13d21",
+  "files": {
+    "rtl/Abhishek/filter_datapath.v": {
+      "before_sha256": "6c90f177cffbfd43cc59a30e6bd78ad6cac94ca28767bb2b65c9af56c40428fc",
+      "after_sha256": "926e73d35cec467b9d1244da8674338277101c16f40652e218c6f389d1edc1ad"
+    },
+    "rtl/Gowtham/stream_window.v": {
+      "before_sha256": "77b3698bc65a1c80b2eeb32a1ccdb11bfec11dafcd38e0011f76a91dc8293649",
+      "after_sha256": "57c26c4ad62aec65a7e29cd20b8b9ab62ec9f69b7c03a22151f2559269a56e65"
+    },
+    "scripts/build_fpga.tcl": {
+      "before_sha256": "80943c2f9cc6f209cb2ec72c0a7d43ab9da9f194cb9de3eedecba8d7af2554bc",
+      "after_sha256": "1715ea89fe2108268f51a94616a88843d1abd495d139ea6f433c99a32b2a8f61"
+    },
+    "scripts/stage_memory.tcl": {
+      "before_sha256": "df27ef8c68b0350186f9c6114c0ecb2ac46012e75c5987442acc945831b540c8",
+      "after_sha256": "e7ea2a8b757fa03a50b1182d8d5d04084bb2a21a0a3cdfe92437a2e551a219c1"
+    },
+    "scripts/test_vivado_paths.py": {
+      "before_sha256": "53d751abf9598b91fb1361db3e15130647d2f8e3999061ea7c88bf28ae321fb8",
+      "after_sha256": "4fa5575b018e220181d937a510f0d3c8c976767321a2c0e168e0729ffd4eecf1"
+    }
+  }
+}

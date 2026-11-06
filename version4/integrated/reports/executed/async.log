@@ -1,0 +1,6 @@
+ASYNC work_batches=150 busy_work_writes=149 retired_busy=44616 hardware=65802 path=66168 check=300 polls=150
+Total tests: 262419, Passed: 262419, Failed: 0
+- sim/check.vh:24: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 3ms; walltime 0.076 s; speed 35.295 ms/s
+- Verilator: cpu 0.076 s on 1 threads; allocated 7 MB

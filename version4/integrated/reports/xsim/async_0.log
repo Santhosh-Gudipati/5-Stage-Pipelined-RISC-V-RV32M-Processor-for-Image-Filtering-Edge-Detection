@@ -1,0 +1,19 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Thu Nov  5 19:12:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/snapshot_async/xsim_script.tcl
+# xsim {snapshot_async} -autoloadwcfg -tclbatch {scripts/xsim_run.tcl}
+Time resolution is 1 ps
+source scripts/xsim_run.tcl
+## run all
+ASYNC work_batches=150 busy_work_writes=149 retired_busy=44616 hardware=65802 path=66168 check=300 polls=150
+Total tests: 262419, Passed: 262419, Failed: 0
+$finish called at time : 2671200 ns : File "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/sim/check.vh" Line 24
+## quit
+INFO: [Common 17-206] Exiting xsim at Thu Nov  5 19:12:48 2026...

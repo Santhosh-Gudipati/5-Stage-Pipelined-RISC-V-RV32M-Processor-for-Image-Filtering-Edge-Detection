@@ -1,0 +1,105 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Nov  5 19:08:47 2026
+# Process ID         : 28216
+# Current directory  : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated
+# Command line       : xsim.exe -log reports/xsim/stream_0_simulator.log -mode tcl -source {xsim.dir/snapshot_stream/xsim_script.tcl}
+# Log file           : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/reports/xsim/stream_0_simulator.log
+# Journal file       : C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated\xsim.jou
+# Running On         : Santhosh
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16780 MB
+# Swap memory        : 5358 MB
+# Total Virtual      : 22139 MB
+# Available Virtual  : 2545 MB
+#-----------------------------------------------------------
+source xsim.dir/snapshot_stream/xsim_script.tcl
+# xsim {snapshot_stream} -autoloadwcfg -tclbatch {scripts/xsim_run.tcl}
+Time resolution is 1 ps
+source scripts/xsim_run.tcl
+## run all
+STREAM pattern=0 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=0 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=1 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=2 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=3 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=4 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=5 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=0 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=1 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=2 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=3 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=4 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=5 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=6 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=7 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=8 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=6 variant=9 cycles=65802 first_write=267 outputs=65536
+STREAM pattern=7 variant=10 cycles=65802 first_write=267 outputs=65536
+Total tests: 27938442, Passed: 27938442, Failed: 0
+$finish called at time : 186929560 ns : File "C:/Users/Santhosh Gudipati/Downloads/RV32IM_Image_System_256x256_Streaming/RV32IM_Image_System_Integrated/integrated/sim/check.vh" Line 24
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:13 . Memory (MB): peak = 203.770 ; gain = 0.066
+## quit
+INFO: xsimkernel Simulation Memory Usage: 12404 KB (Peak: 12404 KB), Simulation CPU Usage: 71812 ms
+INFO: [Common 17-206] Exiting xsim at Thu Nov  5 19:10:01 2026...

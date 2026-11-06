@@ -1,0 +1,24 @@
+SCRIPT ARGUMENT CHECKS ONLY: Vivado commands are mocked; no synthesis, timing, bitstream or hardware validation.
+test_build_orchestration_and_memory_staging (__main__.Paths.test_build_orchestration_and_memory_staging) ... PROJECT: /tmp/vivado_paths_nvzj8ru7/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+BITSTREAM READY: /tmp/vivado_paths_nvzj8ru7/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.runs/impl_1/top.bit
+Review CDC/check_timing reports and confirm no unconstrained functional path before programming.
+ok
+test_existing_project_is_opened_and_repaired (__main__.Paths.test_existing_project_is_opened_and_repaired) ... PROJECT: /tmp/vivado_paths_6gcb3j8d/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+ok
+test_fresh_project_in_space_containing_directory (__main__.Paths.test_fresh_project_in_space_containing_directory) ... PROJECT: /tmp/vivado_paths_0lrc5foq/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+ok
+test_missing_source_has_clear_error (__main__.Paths.test_missing_source_has_clear_error) ... ok
+test_original_unwrapped_filename_reproduces_error (__main__.Paths.test_original_unwrapped_filename_reproduces_error) ... ok
+test_other_open_project_is_rejected (__main__.Paths.test_other_open_project_is_rejected) ... ok
+test_partial_project_is_repaired (__main__.Paths.test_partial_project_is_repaired) ... PROJECT: /tmp/vivado_paths_1jn55q04/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+ok
+test_rerun_is_idempotent (__main__.Paths.test_rerun_is_idempotent) ... PROJECT: /tmp/vivado_paths_we8_easo/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+PROJECT: /tmp/vivado_paths_we8_easo/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.xpr
+ok
+test_synthesis_pre_hook_in_space_containing_run_directory (__main__.Paths.test_synthesis_pre_hook_in_space_containing_run_directory) ... Staged real instruction/data/image initialization in /tmp/vivado_paths_zec1csp6/Santhosh Gudipati/integrated/build/vivado/RV32IM_Image_System.runs/synth_1/firmware
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.054s
+
+OK

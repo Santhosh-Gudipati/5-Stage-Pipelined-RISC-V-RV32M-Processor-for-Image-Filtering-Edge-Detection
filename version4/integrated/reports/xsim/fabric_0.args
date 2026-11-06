@@ -1,0 +1,5 @@
+snapshot_fabric
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/fabric_0_simulator.log

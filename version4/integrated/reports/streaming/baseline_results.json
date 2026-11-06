@@ -1,0 +1,10 @@
+[
+  {
+    "name": "system",
+    "passed": true,
+    "total_checks": 852237,
+    "passed_checks": 852237,
+    "failed_checks": 0,
+    "seconds": 242.18
+  }
+]

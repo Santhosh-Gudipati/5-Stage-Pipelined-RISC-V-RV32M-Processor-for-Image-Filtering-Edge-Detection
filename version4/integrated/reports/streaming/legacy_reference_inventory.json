@@ -1,0 +1,920 @@
+[
+  {
+    "path": "README.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 16,
+        "text": "| Frame BUSY duration | 776,232 cycles | **65,802 cycles** |"
+      },
+      {
+        "line": 33,
+        "text": "legacy subsystem fixtures, generally 64\u00d764; their separate interfaces are not"
+      }
+    ]
+  },
+  {
+    "path": "integrated/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 6,
+        "text": "v1.0 and their 64x64 test environments. Use all integrated components together;"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/ASSUMPTIONS.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 27,
+        "text": "- Standalone packages are retained legacy fixtures, generally 64\u00d764. They are not"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/MUL_UPGRADE.md",
+    "context": "Historical earlier upgrade; docs/README.md.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "refer only to that earlier 64\u00d764-to-256\u00d7256 upgrade, not this delivery."
+      },
+      {
+        "line": 59,
+        "text": "Measured on the same uploaded 64x64 firmware/image/custom-kernel test:"
+      },
+      {
+        "line": 60,
+        "text": "software 357,319 -> 288,127 clocks; accelerator 46,632 -> 46,632;"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/PERFORMANCE.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "| Accelerator BUSY cycles | 776,232 | **65,802** |"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/STREAMING_ARCHITECTURE.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 8,
+        "text": "`254*254*12 + 1020*2 = 776232` busy clocks. This describes the uploaded baseline,"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/TESTING.md",
+    "context": "Current document explicitly compares uploaded baseline/history or states valid memory/page sizes.",
+    "matches": [
+      {
+        "line": 17,
+        "text": "| `neighbors` | Retained reusable legacy 64\u00d764 vectors plus every production 256\u00d7256 coordinate/tap; no longer the production scheduler |"
+      }
+    ]
+  },
+  {
+    "path": "integrated/docs/diff_test_native.c.patch",
+    "context": "Historical earlier upgrade; docs/README.md.",
+    "matches": [
+      {
+        "line": 6,
+        "text": "for (int i = 0; i < 4096; i++) {"
+      },
+      {
+        "line": 37,
+        "text": "-            int32_t mean = image_mean(IMG_IN, 4096, (int32_t)first);"
+      },
+      {
+        "line": 50,
+        "text": "+        int32_t mean = image_mean(IMG_IN, 4096, (int32_t)golden[i]);"
+      }
+    ]
+  },
+  {
+    "path": "integrated/firmware/link.ld",
+    "context": "Valid 4096-byte stack reservation, unrelated to image geometry.",
+    "matches": [
+      {
+        "line": 41,
+        "text": "ASSERT(__bss_end <= __stack_top - 4096, \"DMEM too full: less than 4 KiB left for the stack\")"
+      }
+    ]
+  },
+  {
+    "path": "integrated/host/sim_endpoint.py",
+    "context": "Explicit historical placeholder timing in host-only mock, never performance evidence.",
+    "matches": [
+      {
+        "line": 91,
+        "text": "# Historical arbitrary protocol-test timing (legacy 64x64); NOT measurements."
+      },
+      {
+        "line": 92,
+        "text": "values = (mode, threshold, shift, 1_900_000, 46_632, 46_700, self.hw_errors)"
+      }
+    ]
+  },
+  {
+    "path": "integrated/reference/filter_oracle.py",
+    "context": "Explicit legacy source-image/default retained; production dimensions passed as 256.",
+    "matches": [
+      {
+        "line": 15,
+        "text": "preserve the legacy 64x64 defaults for retained unit fixtures"
+      }
+    ]
+  },
+  {
+    "path": "integrated/reports/RESULTS.md",
+    "context": "Imported/historical evidence unless current report explicitly identifies a new execution; reports/README.md.",
+    "matches": [
+      {
+        "line": 8,
+        "text": "Accelerator 776232 -> 65802 clocks on the same workload; software unchanged at"
+      }
+    ]
+  },
+  {
+    "path": "integrated/rtl/Gowtham/frame_controller.v",
+    "context": "Explicit reusable legacy parameter default; fabric selects production width.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "// Production COORD_BITS=8: 256x256. The reusable default is legacy 64x64."
+      }
+    ]
+  },
+  {
+    "path": "integrated/rtl/Gowtham/image_buffer.v",
+    "context": "Explicit reusable legacy parameter default; fabric selects production width.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "// Parameterized image buffer (default 64x64; integrated SoC uses 256x256) in Block RAM, with two ports"
+      },
+      {
+        "line": 26,
+        "text": "parameter ADDR_BITS = 12,               // 12: 64x64; 16: 256x256"
+      }
+    ]
+  },
+  {
+    "path": "integrated/scripts/generate_frames.py",
+    "context": "Explicit legacy source-image/default retained; production dimensions passed as 256.",
+    "matches": [
+      {
+        "line": 29,
+        "text": "assert len(old) == 4096"
+      }
+    ]
+  },
+  {
+    "path": "integrated/sim/tb_fabric.v",
+    "context": "Legacy verification fixture or unrelated page/data/count constant; current production separately tests 65536 pixels.",
+    "matches": [
+      {
+        "line": 114,
+        "text": "wr(bank_address+i*4096,32'habc00000+bank*256+i);"
+      },
+      {
+        "line": 115,
+        "text": "wr(bank_address+i*4096+4092,32'hdef00000+bank*256+i);"
+      },
+      {
+        "line": 121,
+        "text": "rd(bank_address+i*4096);check(\"page start does not alias\",value,32'habc00000+bank*256+i);"
+      },
+      {
+        "line": 122,
+        "text": "rd(bank_address+i*4096+4092);check(\"page end does not alias\",value,32'hdef00000+bank*256+i);"
+      }
+    ]
+  },
+  {
+    "path": "integrated/sim/tb_neighbors.v",
+    "context": "Legacy verification fixture or unrelated page/data/count constant; current production separately tests 65536 pixels.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "// Exhaustive legacy 64x64 and production 256x256 neighborhood checks."
+      },
+      {
+        "line": 11,
+        "text": "reg [31:0] vectors[0:4096*9*5-1];"
+      },
+      {
+        "line": 17,
+        "text": "for(i=0;i<4096*9;i=i+1)begin"
+      },
+      {
+        "line": 19,
+        "text": "check(\"64x64 legacy neighbor\",addr64,vectors[i*5+3]);"
+      },
+      {
+        "line": 20,
+        "text": "check(\"64x64 legacy border\",border64,vectors[i*5+4]);"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "> fixture, generally 64\u00d764 / contract v1.0. It is not the current production"
+      },
+      {
+        "line": 100,
+        "text": "whole 64x64 image, useful at integration."
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "> **LEGACY v1.0 SUBSYSTEM CONTRACT.** The 64\u00d764 geometry and tap stream"
+      },
+      {
+        "line": 212,
+        "text": "* 64 \u00d7 64 pixels, 8-bit unsigned grayscale, row-major."
+      },
+      {
+        "line": 336,
+        "text": "| `'U'` + 4096 pixel bytes | `\"UOK!\"` (image stored in IMG_IN) |"
+      },
+      {
+        "line": 338,
+        "text": "| `'R'` + mode (u8) + shift (u8) + threshold (u16) | `\"RES1\"` + 7 \u00d7 u32 + 4096 software bytes + 4096 accelerator bytes |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/contracts/g18_contract.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "#define G18_IMG_PIXELS         4096u"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/contracts/g18_contract.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "IMG_PIXELS = 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/contracts/g18_contract.vh",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "localparam integer G18_IMG_PIXELS   = 4096;"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Abhishek/reference/filter_oracle.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 14,
+        "text": "-> full 64x64 output image (border copied), for later integration"
+      },
+      {
+        "line": 90,
+        "text": "\"\"\"Whole 64x64 image; border pixels are copied unchanged.\"\"\""
+      },
+      {
+        "line": 92,
+        "text": "assert len(image) == 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "> fixture, generally 64\u00d764 / contract v1.0. It is not the current production"
+      },
+      {
+        "line": 24,
+        "text": "| `rtl/frame_controller.v` | Walks the 64x64 image, reads 9 neighbours per interior pixel, streams taps to the datapath, writes the result; copies border pixels |"
+      },
+      {
+        "line": 35,
+        "text": "* Controller schedule: interior pixel 12 cycles (9 reads, the last tap one"
+      },
+      {
+        "line": 38,
+        "text": "**46,632 busy cycles** (0.088 pixels/cycle; abstract target \u2265 0.02)."
+      },
+      {
+        "line": 79,
+        "text": "| `tb_frame_controller` | 5 whole frames (4 images + restart right after DONE): every read address and tap order, border reads, write order, exactly-once writes, single DONE on pixel 4095, busy time = 46,632, CPU waits while busy, START while busy ignored, reset mid-frame, output compared with the reference | PASS |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "> **LEGACY v1.0 SUBSYSTEM CONTRACT.** The 64\u00d764 geometry and tap stream"
+      },
+      {
+        "line": 212,
+        "text": "* 64 \u00d7 64 pixels, 8-bit unsigned grayscale, row-major."
+      },
+      {
+        "line": 336,
+        "text": "| `'U'` + 4096 pixel bytes | `\"UOK!\"` (image stored in IMG_IN) |"
+      },
+      {
+        "line": 338,
+        "text": "| `'R'` + mode (u8) + shift (u8) + threshold (u16) | `\"RES1\"` + 7 \u00d7 u32 + 4096 software bytes + 4096 accelerator bytes |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/contracts/g18_contract.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "#define G18_IMG_PIXELS         4096u"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/contracts/g18_contract.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "IMG_PIXELS = 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/contracts/g18_contract.vh",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "localparam integer G18_IMG_PIXELS   = 4096;"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/reference/frame_reference.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 74,
+        "text": "rng = random.Random(4096)"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/reports/test_summary.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 38,
+        "text": "COVER busy_cycles_per_frame=46632 throughput=0.087 pixels/cycle"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/rtl/frame_controller.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "// Walks the 64x64 input image in row-major order and produces every output"
+      },
+      {
+        "line": 11,
+        "text": "//                    the result, write it.                         12 cycles"
+      },
+      {
+        "line": 20,
+        "text": "// Frame time = 3844 x 12 + 252 x 2 = 46,632 busy cycles."
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/rtl/image_buffer.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "// 4 KiB image buffer (one 64x64 8-bit image) in Block RAM, with two ports"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/rtl/neighbor_addr.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "// For the pixel at (row, col) of the 64x64 image:"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/sim/tb_frame_controller.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 332,
+        "text": "if (writes != 4096 || done_pulses != 1 || busy_cycles != expected_busy) begin"
+      },
+      {
+        "line": 333,
+        "text": "$display(\"ERROR: image %0s: writes=%0d done_pulses=%0d busy_cycles=%0d (expected 4096, 1, %0d)\","
+      },
+      {
+        "line": 405,
+        "text": "expected_busy, 4096 / expected_busy, (4096 * 1000 / expected_busy) % 1000);"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/sim/tb_image_buffer.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 54,
+        "text": "// ---- Shadow model: 4096 bytes -------------------------------------------"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Gowtham/sim/tb_neighbor_addr.v",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "// Exhaustive check of neighbor_addr: all 4096 pixels x 9 taps (36,864 cases)"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "> fixture, generally 64\u00d764 / contract v1.0. It is not the current production"
+      },
+      {
+        "line": 36,
+        "text": "| `g18_image.py` | PGM/raw reading without extra packages, PNG/JPG via Pillow, area-average resize to 64x64, side-by-side comparison image, text preview |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "> **LEGACY v1.0 SUBSYSTEM CONTRACT.** The 64\u00d764 geometry and tap stream"
+      },
+      {
+        "line": 212,
+        "text": "* 64 \u00d7 64 pixels, 8-bit unsigned grayscale, row-major."
+      },
+      {
+        "line": 336,
+        "text": "| `'U'` + 4096 pixel bytes | `\"UOK!\"` (image stored in IMG_IN) |"
+      },
+      {
+        "line": 338,
+        "text": "| `'R'` + mode (u8) + shift (u8) + threshold (u16) | `\"RES1\"` + 7 \u00d7 u32 + 4096 software bytes + 4096 accelerator bytes |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/contracts/g18_contract.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "#define G18_IMG_PIXELS         4096u"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/contracts/g18_contract.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "IMG_PIXELS = 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/contracts/g18_contract.vh",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "localparam integer G18_IMG_PIXELS   = 4096;"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/host/g18_host.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 66,
+        "text": "print(f\"Loaded {args.image} as 64x64 grayscale\")"
+      },
+      {
+        "line": 137,
+        "text": "run.add_argument(\"--image\", help=\"PNG/JPG/BMP (needs Pillow), PGM or 4096-byte .raw\")"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/host/g18_image.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 5,
+        "text": "- PGM (P5 binary and P2 text) and raw 4096-byte files work without extra"
+      },
+      {
+        "line": 7,
+        "text": "- Any size is converted to 64x64 grayscale by area averaging (box filter)."
+      },
+      {
+        "line": 88,
+        "text": "\"\"\"Any supported file -> 4096 bytes (64x64 grayscale, row-major).\"\"\""
+      },
+      {
+        "line": 94,
+        "text": "raise ValueError(f\"{path}: a .raw image must have exactly 4096 bytes\")"
+      },
+      {
+        "line": 115,
+        "text": "\"\"\"Put several 64x64 images side by side (scaled up) with a white gap.\"\"\""
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/host/sim_endpoint.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 91,
+        "text": "values = (mode, threshold, shift, 1_900_000, 46_632, 46_700, self.hw_errors)"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Nachekketh/host/tests/test_host.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 30,
+        "text": "IMAGE = bytes((i * 7) % 256 for i in range(4096))"
+      },
+      {
+        "line": 68,
+        "text": "self.assertEqual(len(result.accelerator_image), 4096)"
+      },
+      {
+        "line": 104,
+        "text": "self.assertEqual(caught.exception.expected, 4096)"
+      },
+      {
+        "line": 159,
+        "text": "self.assertEqual(load_image(big), bytes([50] * 4096))"
+      },
+      {
+        "line": 172,
+        "text": "self.assertEqual(len(pixels), 4096)"
+      }
+    ]
+  },
+  {
+    "path": "standalone/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 4,
+        "text": "generally 64\u00d764 images and external contract v1.0. They are not current production"
+      },
+      {
+        "line": 6,
+        "text": "256\u00d7256 firmware or host. Their old 4096-byte images, tap schedules, timing reports"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Santhosh/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "> fixture, generally 64\u00d764 / contract v1.0. It is not the current production"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Santhosh/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "> **LEGACY v1.0 SUBSYSTEM CONTRACT.** The 64\u00d764 geometry and tap stream"
+      },
+      {
+        "line": 212,
+        "text": "* 64 \u00d7 64 pixels, 8-bit unsigned grayscale, row-major."
+      },
+      {
+        "line": 336,
+        "text": "| `'U'` + 4096 pixel bytes | `\"UOK!\"` (image stored in IMG_IN) |"
+      },
+      {
+        "line": 338,
+        "text": "| `'R'` + mode (u8) + shift (u8) + threshold (u16) | `\"RES1\"` + 7 \u00d7 u32 + 4096 software bytes + 4096 accelerator bytes |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Santhosh/contracts/g18_contract.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "#define G18_IMG_PIXELS         4096u"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Santhosh/contracts/g18_contract.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "IMG_PIXELS = 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Santhosh/contracts/g18_contract.vh",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "localparam integer G18_IMG_PIXELS   = 4096;"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/README.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 2,
+        "text": "> fixture, generally 64\u00d764 / contract v1.0. It is not the current production"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/contracts/G18_INTERFACE_CONTRACT.md",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 1,
+        "text": "> **LEGACY v1.0 SUBSYSTEM CONTRACT.** The 64\u00d764 geometry and tap stream"
+      },
+      {
+        "line": 212,
+        "text": "* 64 \u00d7 64 pixels, 8-bit unsigned grayscale, row-major."
+      },
+      {
+        "line": 336,
+        "text": "| `'U'` + 4096 pixel bytes | `\"UOK!\"` (image stored in IMG_IN) |"
+      },
+      {
+        "line": 338,
+        "text": "| `'R'` + mode (u8) + shift (u8) + threshold (u16) | `\"RES1\"` + 7 \u00d7 u32 + 4096 software bytes + 4096 accelerator bytes |"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/contracts/g18_contract.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "#define G18_IMG_PIXELS         4096u"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/contracts/g18_contract.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 11,
+        "text": "IMG_PIXELS = 4096"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/contracts/g18_contract.vh",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 47,
+        "text": "localparam integer G18_IMG_PIXELS   = 4096;"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/firmware/include/platform.h",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 36,
+        "text": "/* Image buffers (64 x 64 bytes each) */"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/firmware/link.ld",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 41,
+        "text": "ASSERT(__bss_end <= __stack_top - 4096, \"DMEM too full: less than 4 KiB left for the stack\")"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/firmware/src/protocol.c",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 7,
+        "text": "*   'U' + 4096 bytes           -> \"UOK!\"  (stored in IMG_IN)"
+      },
+      {
+        "line": 9,
+        "text": "*   'R' + mode shift thr(u16)  -> \"RES1\" + 7 x u32 + 4096 SW + 4096 HW bytes"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/firmware/tests/test_native.c",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 46,
+        "text": "for (int i = 0; i < 4096; i++) {"
+      },
+      {
+        "line": 97,
+        "text": "for (int i = 0; i < 4096; i++) {"
+      },
+      {
+        "line": 112,
+        "text": "uint8_t stored[4096];"
+      },
+      {
+        "line": 126,
+        "text": "int32_t mean = image_mean(IMG_IN, 4096, (int32_t)first);"
+      },
+      {
+        "line": 136,
+        "text": "uint8_t input[4096];"
+      },
+      {
+        "line": 137,
+        "text": "uint8_t expected[4096];"
+      },
+      {
+        "line": 149,
+        "text": "for (int p = 0; p < 4096; p++) {"
+      },
+      {
+        "line": 162,
+        "text": "uint8_t input[4096];"
+      },
+      {
+        "line": 163,
+        "text": "uint8_t expected[4096];"
+      },
+      {
+        "line": 176,
+        "text": "mock.reported_cycles = 46632;"
+      },
+      {
+        "line": 182,
+        "text": "CHECK(result.hardware_cycles == 46632, \"%s: CYCLES not read back\", cases[i].name);"
+      },
+      {
+        "line": 244,
+        "text": "uint8_t noise[4096];"
+      },
+      {
+        "line": 245,
+        "text": "uint8_t expected_custom[4096];"
+      },
+      {
+        "line": 246,
+        "text": "uint8_t expected_gauss[4096];"
+      },
+      {
+        "line": 269,
+        "text": "push_input(noise, 4096);"
+      },
+      {
+        "line": 285,
+        "text": "CHECK(memcmp((const void *)IMG_IN, noise, 4096) == 0, \"uploaded image not in IMG_IN\");"
+      },
+      {
+        "line": 292,
+        "text": "mock.reported_cycles = 46632;"
+      },
+      {
+        "line": 298,
+        "text": "CHECK(out_u32(start + 20) == 46632u, \"RES1 accelerator cycles wrong\");"
+      },
+      {
+        "line": 300,
+        "text": "CHECK(memcmp(&mock.uart_out[start + 32], expected_custom, 4096) == 0, \"RES1 software image wrong\");"
+      },
+      {
+        "line": 301,
+        "text": "CHECK(memcmp(&mock.uart_out[start + 32 + 4096], expected_custom, 4096) == 0, \"RES1 hardware image wrong\");"
+      },
+      {
+        "line": 312,
+        "text": "CHECK(memcmp(&mock.uart_out[start + 32], expected_gauss, 4096) == 0, \"Gaussian software image wrong\");"
+      },
+      {
+        "line": 334,
+        "text": "uint8_t stored[4096];"
+      },
+      {
+        "line": 335,
+        "text": "uint8_t outputs[3][4096];"
+      }
+    ]
+  },
+  {
+    "path": "standalone/Srinivas/reference/sw_reference.py",
+    "context": "Legacy standalone fixture; standalone/README.md explicitly scopes all package code/docs.",
+    "matches": [
+      {
+        "line": 9,
+        "text": "<name>_in.txt    4096 input pixels (decimal, one per line)"
+      },
+      {
+        "line": 10,
+        "text": "<name>_out.txt   4096 expected output pixels"
+      },
+      {
+        "line": 66,
+        "text": "\"noise\": [rng.randrange(256) for _ in range(4096)],"
+      },
+      {
+        "line": 94,
+        "text": "for divisor in (4096, 1000, 7, 1):"
+      }
+    ]
+  }
+]

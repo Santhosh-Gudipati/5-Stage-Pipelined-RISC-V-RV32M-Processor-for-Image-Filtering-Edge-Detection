@@ -1,0 +1,42 @@
+{
+  "simulated": false,
+  "upload_seconds": 5.694,
+  "runs": [
+    {
+      "filter": "gaussian",
+      "mode": 0,
+      "shift": 4,
+      "threshold": 128,
+      "software_cycles": 4789797,
+      "accelerator_cycles": 776232,
+      "accelerator_path_cycles": 776273,
+      "fpga_mismatches": 0,
+      "laptop_mismatches": 0,
+      "transfer_and_run_seconds": 11.68
+    },
+    {
+      "filter": "sharpen",
+      "mode": 1,
+      "shift": 0,
+      "threshold": 128,
+      "software_cycles": 4786045,
+      "accelerator_cycles": 776232,
+      "accelerator_path_cycles": 776273,
+      "fpga_mismatches": 0,
+      "laptop_mismatches": 0,
+      "transfer_and_run_seconds": 11.692
+    },
+    {
+      "filter": "sobel",
+      "mode": 2,
+      "shift": 0,
+      "threshold": 128,
+      "software_cycles": 3757540,
+      "accelerator_cycles": 776232,
+      "accelerator_path_cycles": 776273,
+      "fpga_mismatches": 0,
+      "laptop_mismatches": 0,
+      "transfer_and_run_seconds": 11.648
+    }
+  ]
+}

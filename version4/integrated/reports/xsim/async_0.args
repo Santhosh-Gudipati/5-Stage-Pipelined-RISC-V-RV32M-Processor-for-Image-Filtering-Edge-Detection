@@ -1,0 +1,5 @@
+snapshot_async
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/async_0_simulator.log

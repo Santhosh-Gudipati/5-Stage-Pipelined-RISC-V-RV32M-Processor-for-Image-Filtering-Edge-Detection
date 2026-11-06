@@ -1,0 +1,9 @@
+snapshot_cpu
+-tclbatch
+scripts/xsim_run.tcl
+-log
+reports/xsim/cpu_47_simulator.log
+-testplusarg
+PROG=hazards
+-testplusarg
+WAIT=3

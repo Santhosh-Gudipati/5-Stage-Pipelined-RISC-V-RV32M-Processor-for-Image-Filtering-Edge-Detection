@@ -1,0 +1,6 @@
+COVER muldiv vectors=4768 mul=596 mulh=596 mulhsu=596 mulhu=596 div=596 divu=596 rem=596 remu=596 kill=1 reset=1
+PASS tb_cpu_muldiv: 4768 vectors, exact latency, single-cycle done, kill and reset correct
+- standalone/Santhosh/sim/tb_cpu_muldiv.v:161: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 4ms; walltime 0.061 s; speed 59.912 ms/s
+- Verilator: cpu 0.060 s on 1 threads; allocated 6 MB

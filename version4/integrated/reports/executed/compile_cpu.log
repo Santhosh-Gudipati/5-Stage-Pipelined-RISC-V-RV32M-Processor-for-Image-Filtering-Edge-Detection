@@ -1,0 +1,29 @@
+%Warning-WIDTHEXPAND: sim/tb_cpu.v:45:13: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'retire_rd_write' generates 1 bits.
+                                        : ... note: In instance 'tb_cpu'
+   45 |             check("register write enable",retire_rd_write,trace_words[retired*5+2]);
+      |             ^~~~~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=0.000
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: sim/tb_cpu.v:47:17: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'retire_rd' generates 5 bits.
+                                        : ... note: In instance 'tb_cpu'
+   47 |                 check("destination register",retire_rd,trace_words[retired*5+3]);
+      |                 ^~~~~
+%Warning-WIDTHEXPAND: sim/tb_cpu.v:68:9: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'cpu_halted' generates 1 bits.
+                                       : ... note: In instance 'tb_cpu'
+   68 |         check("CPU halted by expected terminating fault",cpu_halted,check_constants[1]);
+      |         ^~~~~
+%Warning-WIDTHEXPAND: sim/tb_cpu.v:69:9: Operator TASKREF 'check' expects 32 bits on the Function Argument, but Function Argument's VARREF 'cpu_fault_code' generates 4 bits.
+                                       : ... note: In instance 'tb_cpu'
+   69 |         check("precise fault code",cpu_fault_code,ending[0]);check("precise fault PC",cpu_fault_pc,ending[1]);
+      |         ^~~~~
+make: Entering directory '/workspace/scratch/bc4fbb4620e0/stream_work/RV32IM_Image_System_Integrated/integrated/build/cpu'
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated_timing.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated_timing.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o verilated_threads.o /root/.local/lib/python3.12/site-packages/verilator/include/verilated_threads.cpp
+python /root/.local/lib/python3.12/site-packages/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vtb_cpu.cpp Vtb_cpu___024root__0.cpp Vtb_cpu__main.cpp Vtb_cpu__ConstPool__0__Slow.cpp Vtb_cpu___024root__Slow.cpp Vtb_cpu___024root__0__Slow.cpp Vtb_cpu__Syms__Slow.cpp > Vtb_cpu__ALL.cpp
+c++ -Os --std=c++20 -DVL_TIME_CONTEXT -I.  -MMD -I/root/.local/lib/python3.12/site-packages/verilator/include -I/root/.local/lib/python3.12/site-packages/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0     -DVL_TIME_CONTEXT    -c -o Vtb_cpu__ALL.o Vtb_cpu__ALL.cpp
+c++    verilated.o verilated_timing.o verilated_threads.o Vtb_cpu__ALL.a       -o Vtb_cpu
+make: Leaving directory '/workspace/scratch/bc4fbb4620e0/stream_work/RV32IM_Image_System_Integrated/integrated/build/cpu'
+- V e r i l a t i o n   R e p o r t:  rev vUNKNOWN-built20260516-4e853d8
+- Verilator: Built from 2.261 MB sources in 34 modules, into 0.262 MB in 7 C++ files needing 0.004 MB
+- Verilator: Walltime 5.275 s (elab=0.008, cvt=0.032, bld=5.210); cpu 0.069 s on 2 threads; allocated 221.906 MB
