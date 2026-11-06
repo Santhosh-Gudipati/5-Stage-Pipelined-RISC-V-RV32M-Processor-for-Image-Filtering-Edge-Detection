@@ -1,0 +1,21 @@
+RETIRE pc=00000000 rd=10 we=1 value=65536
+RETIRE pc=00000004 rd=1 we=1 value=12
+RETIRE pc=00000008 rd=2 we=1 value=15
+RETIRE pc=0000000c rd=3 we=1 value=27
+RETIRE pc=00000010 rd=0 we=0 value=65536
+RETIRE pc=00000014 rd=4 we=1 value=27
+RETIRE pc=00000018 rd=5 we=1 value=39
+RETIRE pc=0000001c rd=6 we=1 value=585
+RETIRE pc=00000020 rd=7 we=1 value=597
+RETIRE pc=00000024 rd=12 we=0 value=1194
+RETIRE pc=00000030 rd=9 we=1 value=39
+RETIRE pc=00000034 rd=11 we=1 value=51
+RETIRE pc=00000038 rd=4 we=0 value=65540
+RETIRE pc=0000003c rd=12 we=1 value=51
+RETIRE pc=00000040 rd=13 we=1 value=51
+RETIRE pc=00000044 rd=14 we=1 value=1
+PASS: trace validated; cycles=72 retired=16; x6=585 x9=39 x13=51; wrong path squashed
+- tb_diagram.v:38: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 3us; walltime 0.004 s; speed 704.447 us/s
+- Verilator: cpu 0.004 s on 1 threads; allocated 6 MB
